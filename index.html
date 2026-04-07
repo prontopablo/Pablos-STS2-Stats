@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Slay the Spire 2 Run Stats</title>
+  <meta name="description" content="Upload Your Slay the Spire 2 .run files and analyze card and relic win rates in the browser.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="icon" type="image/png" href="queen_boss.png">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <div class="brand-lockup">
+          
+          <div>
+            <img class="brand-mark" src="queen_boss.png" alt="">
+            <h1>Pablo's STS 2 Stats</h1>
+          </div>
+        </div>
+        <p class="lede">
+          Calculate your stats locally in your browser.
+          Nothing is uploaded to a server.
+        </p>
+      </div>
+      <aside class="hero-note merchant-note" id="merchantAside">
+        <p class="eyebrow">Merchant Mode</p>
+        <div class="merchant-note-footer">
+          <button id="merchantRefreshButton" class="merchant-hand-button" type="button" aria-label="Ask the merchant for another line">
+            <img class="merchant-hand" src="merchant_hand.png" alt="">
+          </button>
+        </div>
+        <span id="merchantNoteHint" class="merchant-note-hint">Click the hand to let it loose.</span>
+      </aside>
+    </header>
+
+    <main class="layout">
+      <section class="panel uploader-panel">
+        <div class="panel-head">
+          <h2>Upload Runs</h2>
+          <p>Select individual .run files or choose your entire <i>history</i> folder (<strong>recommended</strong>) for analysis.</p>
+        </div>
+        <div id="uploadSuccessBanner" class="upload-success-banner" hidden aria-live="polite"></div>
+        <p class="upload-help">
+          Windows users can copy this path to find their runs: 
+          <br>
+          <span class="upload-path-row">
+            <code id="runsPathValue">C:\Users\%USERNAME%\AppData\Roaming\SlayTheSpire2\steam\76561198123716611\profile1\saves\history</code>
+            <button
+              id="copyPathButton"
+              class="button button-secondary copy-path-button"
+              type="button"
+              data-copy-text="C:\Users\%USERNAME%\AppData\Roaming\SlayTheSpire2\steam\76561198123716611\profile1\saves\history"
+            >
+              Copy
+            </button>
+          </span>
+        </p>
+
+        <div id="dropzone" class="dropzone" tabindex="0" aria-label="Upload Slay the Spire 2 run files">
+          <p class="dropzone-title">Drop `.run` files here</p>
+          <p class="dropzone-subtitle">or click here to choose a folder</p>
+        </div>
+
+        <div class="upload-actions">
+          <label class="button button-primary">
+            <input id="folderInput" type="file" webkitdirectory directory multiple hidden>
+            Select folder
+          </label>
+          <button id="clearButton" class="button button-ghost" type="button">Clear runs</button>
+        </div>
+
+        <div class="status-strip">
+          <span id="fileStatus">No files loaded</span>
+          <span id="privacyStatus">Analysis stays in your browser</span>
+        </div>
+      </section>
+
+      <section class="panel controls-panel" id="controlsPanel">
+        <div class="panel-head">
+          <h2>Filters</h2>
+        </div>
+
+        <div class="controls-grid">
+          <label>
+            <span>Character</span>
+            <select id="characterSelect"></select>
+          </label>
+
+          <label>
+            <span>Run type</span>
+            <select id="partySizeSelect">
+              <option value="ALL">All run types</option>
+              <option value="SOLO">Solo only</option>
+              <option value="MULTIPLAYER">Multiplayer only</option>
+            </select>
+          </label>
+
+          <label>
+            <span class="field-label">Minimum samples <button class="info-pill" type="button" aria-label="Explain minimum samples" data-help-tooltip="Hide rows with fewer samples than this threshold. Raise this value to remove cards/relics with low sample counts.">?</button></span>
+            <input id="minSamplesInput" type="number" min="1" step="1" value="3">
+          </label>
+
+          <label>
+            <span class="field-label">Search <button class="info-pill" type="button" aria-label="Explain search" data-help-tooltip="Search by name for a card/relic.">?</button></span>
+            <input id="searchInput" type="search" placeholder="Search here, e.g., Pommel Strike">
+          </label>
+        </div>
+        <br>
+        <div class="toggle-row">
+          <label class="toggle">
+            <span>Include abandoned runs: <input id="includeAbandonedInput" type="checkbox"></span>
+          </label>
+        </div>
+      </section>
+
+      <section class="summary-grid" id="summaryGrid">
+        <article class="summary-card">
+          <span class="summary-label summary-label-row">Processed runs <button class="info-pill" type="button" aria-label="Explain processed runs" data-help-tooltip="Runs included after parsing and applying the current filters. Displayed as processed runs over total loaded files.">?</button></span>
+          <strong id="processedFilesValue">0</strong>
+        </article>
+        <article class="summary-card">
+          <span class="summary-label summary-label-row">Samples <button class="info-pill" type="button" aria-label="Explain samples" data-help-tooltip="Player samples included in the analysis. Multiplayer runs contribute one sample per included player.">?</button></span>
+          <strong id="samplesValue">0</strong>
+        </article>
+        <article class="summary-card">
+          <span class="summary-label">Run win rate</span>
+          <strong id="runWinRateValue">0.00%</strong>
+        </article>
+        <article class="summary-card">
+          <span class="summary-label summary-label-row">Card Reward Screens <button class="info-pill" type="button" aria-label="Explain card reward screens" data-help-tooltip="Number of non-shop reward screens where at least one included player was offered cards.">?</button></span>
+          <strong id="cardOfferScreensValue">0</strong>
+        </article>
+        <article class="summary-card">
+          <span class="summary-label summary-label-row">Relic Reward Screens <button class="info-pill" type="button" aria-label="Explain relic reward screens" data-help-tooltip="Number of reward or ancient-choice screens where at least one included player was offered relics.">?</button></span>
+          <strong id="relicOfferScreensValue">0</strong>
+        </article>
+      </section>
+
+            <section class="panel table-panel">
+        <div class="panel-head split-head">
+          <div>
+            <h2>Cards</h2>
+            <p>Final-build win rates plus reward offer and pick-rate stats for cards found in uploaded runs.</p>
+          </div>
+          <div class="table-action-group">
+            <button id="toggleCardsTableButton" class="button button-ghost table-action-button" type="button">Collapse</button>
+          </div>
+        </div>
+
+        <div id="cardsTableWrap" class="table-wrap">
+          <table id="cardsTable">
+            <thead>
+              <tr>
+                <th data-key="id">Card</th>
+                <th data-key="samples">Samples</th>
+                <th data-key="wins">Wins</th>
+                <th data-key="losses">Losses</th>
+                <th data-key="winRatePct">Win rate</th>
+                <th data-key="averageCopies">Avg copies</th>
+                <th data-key="offered">Offered</th>
+                <th data-key="offerRatePct">Offer rate</th>
+                <th data-key="picked">Picked</th>
+                <th data-key="skipped">Skipped</th>
+                <th data-key="pickRatePct">Pick rate</th>
+                <th data-key="pickedWinRatePct">Win % if picked</th>
+                <th data-key="skippedWinRatePct">Win % if skipped</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div id="cardsTableFooter" class="table-footer">
+          <span id="cardsTableCount" class="table-count"></span>
+          <button id="cardsShowMoreButton" class="button button-ghost table-action-button" type="button">Show more</button>
+        </div>
+      </section>
+
+      <section class="panel table-panel">
+        <div class="panel-head split-head">
+          <div>
+            <h2>Relics</h2>
+            <p>Final-build win rates plus reward offer and pick-rate stats for relics found in uploaded runs.</p>
+          </div>
+          <div class="table-action-group">
+            <button id="toggleRelicsTableButton" class="button button-ghost table-action-button" type="button">Collapse</button>
+          </div>
+        </div>
+
+        <div id="relicsTableWrap" class="table-wrap">
+          <table id="relicsTable">
+            <thead>
+              <tr>
+                <th data-key="id">Relic</th>
+                <th data-key="samples">Samples</th>
+                <th data-key="wins">Wins</th>
+                <th data-key="losses">Losses</th>
+                <th data-key="winRatePct">Win rate</th>
+                <th data-key="averageCopies">Avg copies</th>
+                <th data-key="offered">Offered</th>
+                <th data-key="offerRatePct">Offer rate</th>
+                <th data-key="picked">Picked</th>
+                <th data-key="skipped">Skipped</th>
+                <th data-key="pickRatePct">Pick rate</th>
+                <th data-key="pickedWinRatePct">Win if picked</th>
+                <th data-key="skippedWinRatePct">Win if skipped</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div id="relicsTableFooter" class="table-footer">
+          <span id="relicsTableCount" class="table-count"></span>
+          <button id="relicsShowMoreButton" class="button button-ghost table-action-button" type="button">Show more</button>
+        </div>
+      </section>
+
+      <section class="panel chart-panel">
+        <div class="panel-head">
+          <h2 class="heading-with-help">Floors Reached <button class="info-pill" type="button" aria-label="Explain floors reached" data-help-tooltip="Each bar shows the percentage of filtered runs that reached that floor or higher.">?</button></h2>
+          <p>Survival curve showing the percentage of filtered runs that reached each floor.</p>
+        </div>
+        <div id="floorReachChart" class="floor-chart" aria-live="polite"></div>
+      </section>
+
+      <div id="failureBox" class="failure-box" hidden>
+        <h3>Parse failures</h3>
+        <ul id="failureList"></ul>
+      </div>
+
+      <section class="panel table-panel">
+        <div class="panel-head split-head">
+          <div>
+            <h2>Cause of Death</h2>
+            <p>Encounter and event losses across filtered runs.</p>
+          </div>
+          <div class="table-action-group">
+            <button id="toggleDeathsTableButton" class="button button-ghost table-action-button" type="button">Collapse</button>
+          </div>
+        </div>
+
+        <div id="deathCauseChart" class="death-bar-chart" aria-live="polite"></div>
+
+        <div id="deathsTableWrap" class="table-wrap">
+          <table id="deathsTable">
+            <thead>
+              <tr>
+                <th data-key="label">Cause</th>
+                <th data-key="type"></th>
+                <th data-key="losses">Losses</th>
+                <th data-key="sharePct">Loss share</th>
+                <th data-key="averageFloor">Avg floor</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+
+        <div id="deathsTableFooter" class="table-footer">
+          <span id="deathsTableCount" class="table-count"></span>
+          <button id="deathsShowMoreButton" class="button button-ghost table-action-button" type="button">Show more</button>
+        </div>
+      </section>
+
+      <section class="insights-grid">
+        <section class="panel chart-panel">
+          <div class="panel-head">
+            <h2>HP Trajectory</h2>
+            <p>Average current HP percentage by floor, split by wins and losses.</p>
+          </div>
+          <div id="hpTrajectoryChart" class="line-chart" aria-live="polite"></div>
+        </section>
+
+        <section class="panel chart-panel">
+          <div class="panel-head">
+            <h2>Encounter Efficiency</h2>
+            <p>Average turns taken versus average HP lost for combat encounters.</p>
+          </div>
+          <div id="encounterEfficiencyChart" class="scatter-chart" aria-live="polite"></div>
+        </section>
+      </section>
+
+      <section class="panel chart-panel">
+        <div class="panel-head">
+          <h2>Pick Rate vs Win Delta</h2>
+          <p>Points above zero won more often when picked than when skipped.</p>
+        </div>
+        <div class="chart-split">
+          <section class="subchart-panel">
+            <h3>Cards</h3>
+            <div id="cardPickScatterChart" class="scatter-chart" aria-live="polite"></div>
+          </section>
+          <section class="subchart-panel">
+            <h3>Relics</h3>
+            <div id="relicPickScatterChart" class="scatter-chart" aria-live="polite"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="merchantTopDialog" class="merchant-top-dialog" hidden aria-live="polite">
+    <p id="merchantTopDialogText"></p>
+  </div>
+  <img id="merchantFloatingHand" class="merchant-floating-hand" src="merchant_hand.png" alt="" hidden>
+  <div id="hoverTooltip" class="hover-tooltip" hidden></div>
+  <div id="statusToast" class="status-toast" hidden aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

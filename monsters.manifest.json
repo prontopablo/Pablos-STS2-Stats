@@ -1,0 +1,397 @@
+{
+    "amalgam":  [
+                    "monsters\\amalgam\\amalgam.png"
+                ],
+    "architect":  [
+                      "monsters\\architect\\architect.png"
+                  ],
+    "assassin_ruby_raider":  [
+                                 "monsters\\assassin_ruby_raider\\assassin_ruby_raider.png"
+                             ],
+    "axe_bot":  [
+                    "monsters\\axebot\\axe_bot.png"
+                ],
+    "axe_ruby_raider":  [
+                            "monsters\\axe_ruby_raider\\axe_ruby_raider.png"
+                        ],
+    "axebot":  [
+                   "monsters\\axebot\\axe_bot.png"
+               ],
+    "battleworn_dummy":  [
+                             "monsters\\battleworn_dummy\\battleworn_dummy.png"
+                         ],
+    "bowlbug":  [
+                    "monsters\\bowlbug\\bowlbug.png",
+                    "monsters\\bowlbug\\bowlbug_cocoon.png"
+                ],
+    "bowlbug_cocoon":  [
+                           "monsters\\bowlbug\\bowlbug_cocoon.png"
+                       ],
+    "brute_ruby_raider":  [
+                              "monsters\\brute_ruby_raider\\brute_ruby_raider.png"
+                          ],
+    "bygone_effigy":  [
+                          "monsters\\bygone_effigy\\bygone_effigy.png"
+                      ],
+    "byrdonis":  [
+                     "monsters\\byrdonis\\byrdonis.png"
+                 ],
+    "byrdpip":  [
+                    "monsters\\byrdpip\\byrdpip.png"
+                ],
+    "ceremonial_beast":  [
+                             "monsters\\ceremonial_beast\\ceremonial_beast.png",
+                             "monsters\\ceremonial_beast\\death_emitter.png"
+                         ],
+    "chomper":  [
+                    "monsters\\chomper\\chomper.png"
+                ],
+    "corpse_slug":  [
+                        "monsters\\corpse_slug\\corpse_slug.png"
+                    ],
+    "crossbow_ruby_raider":  [
+                                 "monsters\\crossbow_ruby_raider\\crossbow_ruby_raider.png"
+                             ],
+    "cubex_construct":  [
+                            "monsters\\cubex_construct\\cubex_construct.png"
+                        ],
+    "cultists":  [
+                     "monsters\\cultists\\cultists.png"
+                 ],
+    "death_emitter":  [
+                          "monsters\\ceremonial_beast\\death_emitter.png"
+                      ],
+    "decimillipede":  [
+                          "monsters\\decimillipede\\decimillipede.png",
+                          "monsters\\decimillipede\\rockstone.png"
+                      ],
+    "devoted_sculptor":  [
+                             "monsters\\devoted_sculptor\\devoted_sculptor.png"
+                         ],
+    "entomancer":  [
+                       "monsters\\entomancer\\entomancer.png"
+                   ],
+    "exoskeleton":  [
+                        "monsters\\exoskeleton\\exoskeleton.png"
+                    ],
+    "eye_with_teeth":  [
+                           "monsters\\eye_with_teeth\\eye_with_teeth.png"
+                       ],
+    "fabricator":  [
+                       "monsters\\fabricator\\fabricator.png"
+                   ],
+    "false_queen":  [
+                        "monsters\\queen\\false_queen.png"
+                    ],
+    "fat_gremlin":  [
+                        "monsters\\fat_gremlin\\fat_gremlin.png"
+                    ],
+    "flail_knight":  [
+                         "monsters\\flail_knight\\flailknight.png"
+                     ],
+    "flailknight":  [
+                        "monsters\\flail_knight\\flailknight.png"
+                    ],
+    "flying_mushrooms":  [
+                             "monsters\\flying_mushrooms\\flying_mushrooms.png"
+                         ],
+    "fogmog":  [
+                   "monsters\\fogmog\\fogmog.png"
+               ],
+    "fossil_stalker":  [
+                           "monsters\\fossil_stalker\\fossil_stalker.png"
+                       ],
+    "frog_knight":  [
+                        "monsters\\frog_knight\\frog_knight.png"
+                    ],
+    "fuzzy_wurm_crawler":  [
+                               "monsters\\fuzzy_wurm_crawler\\fuzzy_wurm_crawler.png"
+                           ],
+    "gas_bomb":  [
+                     "monsters\\gas_bomb\\gas_bomb.png",
+                     "monsters\\gas_bomb\\gas_bomb_2.png"
+                 ],
+    "gas_bomb_2":  [
+                       "monsters\\gas_bomb\\gas_bomb_2.png"
+                   ],
+    "gremlin_merc":  [
+                         "monsters\\gremlin_merc\\gremlin_merc.png"
+                     ],
+    "guardbot":  [
+                     "monsters\\guardbot\\guardbot.png"
+                 ],
+    "haunted_ship":  [
+                         "monsters\\haunted_ship\\haunted_ship.png"
+                     ],
+    "hunter_killer":  [
+                          "monsters\\hunter_killer\\hunterkiller.png"
+                      ],
+    "hunterkiller":  [
+                         "monsters\\hunter_killer\\hunterkiller.png"
+                     ],
+    "infested_guardian":  [
+                              "monsters\\infested_guardian\\infested_guardian.png"
+                          ],
+    "infested_prism":  [
+                           "monsters\\infested_prism\\infested_prism.png"
+                       ],
+    "infested_purifier":  [
+                              "monsters\\infested_purifier\\infested_purifier.png"
+                          ],
+    "inklet":  [
+                   "monsters\\inklet\\inklet.png"
+               ],
+    "kaiser_crab":  [
+                        "monsters\\kaiser_crab\\kaiser_crab.png",
+                        "monsters\\kaiser_crab\\kaiser_crab_2.png",
+                        "monsters\\kaiser_crab\\kaiser_crab_3.png",
+                        "monsters\\kaiser_crab\\kaiser_crab_4.png"
+                    ],
+    "kaiser_crab_2":  [
+                          "monsters\\kaiser_crab\\kaiser_crab_2.png"
+                      ],
+    "kaiser_crab_3":  [
+                          "monsters\\kaiser_crab\\kaiser_crab_3.png"
+                      ],
+    "kaiser_crab_4":  [
+                          "monsters\\kaiser_crab\\kaiser_crab_4.png"
+                      ],
+    "kin_follower":  [
+                         "monsters\\kin_follower\\kin_follower.png"
+                     ],
+    "kin_priest":  [
+                       "monsters\\kin_priest\\kin_priest.png"
+                   ],
+    "knowledge_demon":  [
+                            "monsters\\knowledge_demon\\knowledge_demon.png"
+                        ],
+    "lagavulin_matriarch":  [
+                                "monsters\\lagavulin_matriarch\\lagavulin_matriarch.png"
+                            ],
+    "leaf_slime_m":  [
+                         "monsters\\leaf_slime_m\\leaf_slime_m.png"
+                     ],
+    "leaf_slime_s":  [
+                         "monsters\\leaf_slime_s\\leaf_slime_s.png"
+                     ],
+    "living_shield":  [
+                          "monsters\\living_shield\\living_shield.png"
+                      ],
+    "living_smog":  [
+                        "monsters\\living_smog\\living_smog.png",
+                        "monsters\\living_smog\\living_smog_2.png"
+                    ],
+    "living_smog_2":  [
+                          "monsters\\living_smog\\living_smog_2.png"
+                      ],
+    "louse_progenitor":  [
+                             "monsters\\louse_progenitor\\louse_progenitor.png"
+                         ],
+    "magi_knight":  [
+                        "monsters\\magi_knight\\magi_knight.png"
+                    ],
+    "mawler":  [
+                   "monsters\\mawler\\mawler.png"
+               ],
+    "mecha_knight":  [
+                         "monsters\\mecha_knight\\mecha_knight.png"
+                     ],
+    "myte":  [
+                 "monsters\\myte\\myte.png"
+             ],
+    "nibbit":  [
+                   "monsters\\nibbit\\nibbit.png"
+               ],
+    "noisebot":  [
+                     "monsters\\noisebot\\noisebot.png"
+                 ],
+    "orb_head":  [
+                     "monsters\\orb_head\\orb_head.png"
+                 ],
+    "osty":  [
+                 "monsters\\osty\\osty.png"
+             ],
+    "ovicopter":  [
+                      "monsters\\ovicopter\\ovicopter.png"
+                  ],
+    "owl_magistrate":  [
+                           "monsters\\owl_magistrate\\owl_magistrate.png",
+                           "monsters\\owl_magistrate\\owl_magistrate_2.png"
+                       ],
+    "owl_magistrate_2":  [
+                             "monsters\\owl_magistrate\\owl_magistrate_2.png"
+                         ],
+    "paels_legion":  [
+                         "monsters\\paels_legion\\paels_legion.png"
+                     ],
+    "parafright":  [
+                       "monsters\\parafright\\parafright.png"
+                   ],
+    "phantasmal_gardener":  [
+                                "monsters\\phantasmal_gardener\\phantasmal_gardener.png"
+                            ],
+    "phrog_parasite":  [
+                           "monsters\\phrog_parasite\\phrog_parasite.png"
+                       ],
+    "punch_construct":  [
+                            "monsters\\punch_construct\\punch_construct.png"
+                        ],
+    "queen":  [
+                  "monsters\\queen\\false_queen.png"
+              ],
+    "rockstone":  [
+                      "monsters\\decimillipede\\rockstone.png"
+                  ],
+    "ruby_raider_tracker":  [
+                                "monsters\\tracker_ruby_raider\\ruby_raider_tracker.png"
+                            ],
+    "scroll_of_biting":  [
+                             "monsters\\scroll_of_biting\\scroll_of_biting.png"
+                         ],
+    "seapunk":  [
+                    "monsters\\seapunk\\seapunk.png"
+                ],
+    "sewer_clam":  [
+                       "monsters\\sewer_clam\\sewer_clam.png"
+                   ],
+    "shrinker_beetle":  [
+                            "monsters\\shrinker_beetle\\shrinker_beetle.png"
+                        ],
+    "slimed_berserker":  [
+                             "monsters\\slimed_berserker\\slimed_berserker.png"
+                         ],
+    "slithering_strangler":  [
+                                 "monsters\\slithering_strangler\\slithering_strangler.png"
+                             ],
+    "sludge_spinner":  [
+                           "monsters\\sludge_spinner\\sludge_spinner.png"
+                       ],
+    "slumbering_beetle":  [
+                              "monsters\\slumbering_beetle\\slumberingbeetle.png"
+                          ],
+    "slumberingbeetle":  [
+                             "monsters\\slumbering_beetle\\slumberingbeetle.png"
+                         ],
+    "snapping_jaxfruit":  [
+                              "monsters\\snapping_jaxfruit\\snapping_jaxfruit.png"
+                          ],
+    "sneaky_gremlin":  [
+                           "monsters\\sneaky_gremlin\\sneaky_gremlin.png"
+                       ],
+    "soul_fysh":  [
+                      "monsters\\soul_fysh\\soul_fysh.png",
+                      "monsters\\soul_fysh\\soul_fysh_2.png"
+                  ],
+    "soul_fysh_2":  [
+                        "monsters\\soul_fysh\\soul_fysh_2.png"
+                    ],
+    "soul_nexus":  [
+                       "monsters\\soul_nexus\\soulnexus.png"
+                   ],
+    "soulnexus":  [
+                      "monsters\\soul_nexus\\soulnexus.png"
+                  ],
+    "spectral_knight":  [
+                            "monsters\\spectral_knight\\spectral_knight.png"
+                        ],
+    "spiny_toad":  [
+                       "monsters\\spiny_toad\\spinytoad.png"
+                   ],
+    "spinytoad":  [
+                      "monsters\\spiny_toad\\spinytoad.png"
+                  ],
+    "stabbot":  [
+                    "monsters\\stabbot\\stabbot.png"
+                ],
+    "terror_eel":  [
+                       "monsters\\terror_eel\\terror_eel.png"
+                   ],
+    "test_subject":  [
+                         "monsters\\test_subject\\test_subject.png",
+                         "monsters\\test_subject\\test_subject_2.png",
+                         "monsters\\test_subject\\test_subject_3.png"
+                     ],
+    "test_subject_2":  [
+                           "monsters\\test_subject\\test_subject_2.png"
+                       ],
+    "test_subject_3":  [
+                           "monsters\\test_subject\\test_subject_3.png"
+                       ],
+    "the_forgotten":  [
+                          "monsters\\the_forgotten\\the_forgotten.png",
+                          "monsters\\the_forgotten\\the_forgotten_2.png"
+                      ],
+    "the_forgotten_2":  [
+                            "monsters\\the_forgotten\\the_forgotten_2.png"
+                        ],
+    "the_insatiable":  [
+                           "monsters\\the_insatiable\\the_insatiable.png"
+                       ],
+    "the_lost":  [
+                     "monsters\\the_lost\\the_lost.png",
+                     "monsters\\the_lost\\the_lost_2.png"
+                 ],
+    "the_lost_2":  [
+                       "monsters\\the_lost\\the_lost_2.png"
+                   ],
+    "the_obscura":  [
+                        "monsters\\the_obscura\\the_obscura.png"
+                    ],
+    "thieving_hopper":  [
+                            "monsters\\thieving_hopper\\thievinghopper.png"
+                        ],
+    "thievinghopper":  [
+                           "monsters\\thieving_hopper\\thievinghopper.png"
+                       ],
+    "toadpole":  [
+                     "monsters\\toadpole\\toadpole.png"
+                 ],
+    "tough_egg":  [
+                      "monsters\\tough_egg\\tough_egg.png"
+                  ],
+    "tracker_ruby_raider":  [
+                                "monsters\\tracker_ruby_raider\\ruby_raider_tracker.png"
+                            ],
+    "tunneler":  [
+                     "monsters\\tunneler\\tunneler.png"
+                 ],
+    "turret_operator":  [
+                            "monsters\\turret_operator\\turret_operator.png"
+                        ],
+    "twig_slime_m":  [
+                         "monsters\\twig_slime_m\\twig_slime_m.png"
+                     ],
+    "twig_slime_s":  [
+                         "monsters\\twig_slime_s\\twig_slime_s.png"
+                     ],
+    "two_tailed_rat":  [
+                           "monsters\\two_tailed_rat\\two_tailed_rat.png"
+                       ],
+    "vantom":  [
+                   "monsters\\vantom\\vantom.png"
+               ],
+    "vine_shambler":  [
+                          "monsters\\vine_shambler\\vine_shambler.png"
+                      ],
+    "waterfall_giant":  [
+                            "monsters\\waterfall_giant\\waterfall_giant.png",
+                            "monsters\\waterfall_giant\\waterfall_giant_2.png",
+                            "monsters\\waterfall_giant\\waterfall_giant_3.png",
+                            "monsters\\waterfall_giant\\waterfall_giant_4.png"
+                        ],
+    "waterfall_giant_2":  [
+                              "monsters\\waterfall_giant\\waterfall_giant_2.png"
+                          ],
+    "waterfall_giant_3":  [
+                              "monsters\\waterfall_giant\\waterfall_giant_3.png"
+                          ],
+    "waterfall_giant_4":  [
+                              "monsters\\waterfall_giant\\waterfall_giant_4.png"
+                          ],
+    "wriggler":  [
+                     "monsters\\wriggler\\wriggler.png"
+                 ],
+    "zapbot":  [
+                   "monsters\\zapbot\\zapbot.png"
+               ]
+}

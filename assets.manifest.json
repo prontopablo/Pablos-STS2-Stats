@@ -1,0 +1,3089 @@
+{
+    "cards":  {
+                  "abrasive":  [
+                                   "card_portraits\\silent\\beta\\abrasive.png"
+                               ],
+                  "accelerant":  [
+                                     "card_portraits\\silent\\accelerant.png"
+                                 ],
+                  "accuracy":  [
+                                   "card_portraits\\silent\\accuracy.png"
+                               ],
+                  "acrobatics":  [
+                                     "card_portraits\\silent\\acrobatics.png"
+                                 ],
+                  "adaptive_strike":  [
+                                          "card_portraits\\defect\\beta\\adaptive_strike.png"
+                                      ],
+                  "adrenaline":  [
+                                     "card_portraits\\silent\\adrenaline.png"
+                                 ],
+                  "afterimage":  [
+                                     "card_portraits\\silent\\afterimage.png"
+                                 ],
+                  "afterlife":  [
+                                    "card_portraits\\necrobinder\\afterlife.png",
+                                    "card_portraits\\necrobinder\\beta\\afterlife.png"
+                                ],
+                  "aggression":  [
+                                     "card_portraits\\ironclad\\aggression.png"
+                                 ],
+                  "alchemize":  [
+                                    "card_portraits\\colorless\\alchemize.png"
+                                ],
+                  "alignment":  [
+                                    "card_portraits\\regent\\alignment.png",
+                                    "card_portraits\\regent\\beta\\alignment.png"
+                                ],
+                  "all_for_one":  [
+                                      "card_portraits\\defect\\all_for_one.png"
+                                  ],
+                  "anger":  [
+                                "card_portraits\\ironclad\\anger.png"
+                            ],
+                  "anointed":  [
+                                   "card_portraits\\colorless\\anointed.png"
+                               ],
+                  "anticipate":  [
+                                     "card_portraits\\silent\\anticipate.png"
+                                 ],
+                  "apotheosis":  [
+                                     "card_portraits\\event\\apotheosis.png"
+                                 ],
+                  "apparition":  [
+                                     "card_portraits\\event\\beta\\apparition.png"
+                                 ],
+                  "armaments":  [
+                                    "card_portraits\\ironclad\\armaments.png"
+                                ],
+                  "arsenal":  [
+                                  "card_portraits\\regent\\arsenal.png",
+                                  "card_portraits\\regent\\beta\\arsenal.png"
+                              ],
+                  "ascenders_bane":  [
+                                         "card_portraits\\curse\\ascenders_bane.png",
+                                         "card_portraits\\curse\\beta\\ascenders_bane.png"
+                                     ],
+                  "ashen_strike":  [
+                                       "card_portraits\\ironclad\\ashen_strike.png"
+                                   ],
+                  "assassinate":  [
+                                      "card_portraits\\silent\\assassinate.png"
+                                  ],
+                  "astral_pulse":  [
+                                       "card_portraits\\regent\\astral_pulse.png",
+                                       "card_portraits\\regent\\beta\\astral_pulse.png"
+                                   ],
+                  "automation":  [
+                                     "card_portraits\\colorless\\automation.png",
+                                     "card_portraits\\colorless\\beta\\automation.png"
+                                 ],
+                  "backflip":  [
+                                   "card_portraits\\silent\\backflip.png"
+                               ],
+                  "backstab":  [
+                                   "card_portraits\\silent\\backstab.png"
+                               ],
+                  "bad_luck":  [
+                                   "card_portraits\\curse\\beta\\bad_luck.png"
+                               ],
+                  "ball_lightning":  [
+                                         "card_portraits\\defect\\ball_lightning.png"
+                                     ],
+                  "bandage_up":  [
+                                     "card_portraits\\colorless\\bandage_up.png"
+                                 ],
+                  "banshees_cry":  [
+                                       "card_portraits\\necrobinder\\banshees_cry.png",
+                                       "card_portraits\\necrobinder\\beta\\banshees_cry.png"
+                                   ],
+                  "barrage":  [
+                                  "card_portraits\\defect\\barrage.png",
+                                  "card_portraits\\defect\\beta\\barrage.png"
+                              ],
+                  "barricade":  [
+                                    "card_portraits\\ironclad\\barricade.png"
+                                ],
+                  "bash":  [
+                               "card_portraits\\ironclad\\bash.png"
+                           ],
+                  "battle_trance":  [
+                                        "card_portraits\\ironclad\\battle_trance.png"
+                                    ],
+                  "beacon_of_hope":  [
+                                         "card_portraits\\colorless\\beacon_of_hope.png",
+                                         "card_portraits\\colorless\\beta\\beacon_of_hope.png"
+                                     ],
+                  "beam_cell":  [
+                                    "card_portraits\\defect\\beam_cell.png"
+                                ],
+                  "beat_down":  [
+                                    "card_portraits\\colorless\\beat_down.png",
+                                    "card_portraits\\colorless\\beta\\beat_down.png"
+                                ],
+                  "beat_into_shape":  [
+                                          "card_portraits\\regent\\beat_into_shape.png",
+                                          "card_portraits\\regent\\beta\\beat_into_shape.png"
+                                      ],
+                  "beckon":  [
+                                 "card_portraits\\status\\beckon.png",
+                                 "card_portraits\\status\\beta\\beckon.png"
+                             ],
+                  "begone":  [
+                                 "card_portraits\\regent\\begone.png",
+                                 "card_portraits\\regent\\beta\\begone.png"
+                             ],
+                  "believe_in_you":  [
+                                         "card_portraits\\colorless\\believe_in_you.png",
+                                         "card_portraits\\colorless\\beta\\believe_in_you.png"
+                                     ],
+                  "beta":  [
+                               "card_portraits\\colorless\\beta.png"
+                           ],
+                  "biased_cognition":  [
+                                           "card_portraits\\defect\\biased_cognition.png"
+                                       ],
+                  "big_bang":  [
+                                   "card_portraits\\regent\\big_bang.png",
+                                   "card_portraits\\regent\\beta\\big_bang.png"
+                               ],
+                  "bite":  [
+                               "card_portraits\\colorless\\bite.png"
+                           ],
+                  "black_hole":  [
+                                     "card_portraits\\regent\\black_hole.png",
+                                     "card_portraits\\regent\\beta\\black_hole.png"
+                                 ],
+                  "blackened_blade":  [
+                                          "card_portraits\\silent\\blackened_blade.png"
+                                      ],
+                  "blade_dance":  [
+                                      "card_portraits\\silent\\blade_dance.png"
+                                  ],
+                  "blade_of_ink":  [
+                                       "card_portraits\\silent\\blade_of_ink.png",
+                                       "card_portraits\\silent\\beta\\blade_of_ink.png"
+                                   ],
+                  "blight_strike":  [
+                                        "card_portraits\\necrobinder\\blight_strike.png"
+                                    ],
+                  "blood_wall":  [
+                                     "card_portraits\\ironclad\\blood_wall.png"
+                                 ],
+                  "bloodletting":  [
+                                       "card_portraits\\ironclad\\bloodletting.png"
+                                   ],
+                  "bludgeon":  [
+                                   "card_portraits\\ironclad\\bludgeon.png"
+                               ],
+                  "blur":  [
+                               "card_portraits\\silent\\blur.png"
+                           ],
+                  "body_slam":  [
+                                    "card_portraits\\ironclad\\body_slam.png"
+                                ],
+                  "bodyguard":  [
+                                    "card_portraits\\necrobinder\\bodyguard.png",
+                                    "card_portraits\\necrobinder\\beta\\bodyguard.png"
+                                ],
+                  "bolas":  [
+                                "card_portraits\\colorless\\bolas.png"
+                            ],
+                  "bombardment":  [
+                                      "card_portraits\\regent\\bombardment.png",
+                                      "card_portraits\\regent\\beta\\bombardment.png"
+                                  ],
+                  "bone_shards":  [
+                                      "card_portraits\\necrobinder\\bone_shards.png",
+                                      "card_portraits\\necrobinder\\beta\\bone_shards.png"
+                                  ],
+                  "boost_away":  [
+                                     "card_portraits\\defect\\boost_away.png",
+                                     "card_portraits\\defect\\beta\\boost_away.png"
+                                 ],
+                  "boot_sequence":  [
+                                        "card_portraits\\defect\\boot_sequence.png"
+                                    ],
+                  "borrowed_time":  [
+                                        "card_portraits\\necrobinder\\borrowed_time.png"
+                                    ],
+                  "bouncing_flask":  [
+                                         "card_portraits\\silent\\bouncing_flask.png"
+                                     ],
+                  "brand":  [
+                                "card_portraits\\ironclad\\brand.png"
+                            ],
+                  "break":  [
+                                "card_portraits\\ironclad\\break.png"
+                            ],
+                  "breakthrough":  [
+                                       "card_portraits\\ironclad\\breakthrough.png"
+                                   ],
+                  "brightest_flame":  [
+                                          "card_portraits\\event\\brightest_flame.png",
+                                          "card_portraits\\event\\beta\\brightest_flame.png"
+                                      ],
+                  "bubble_bubble":  [
+                                        "card_portraits\\silent\\bubble_bubble.png",
+                                        "card_portraits\\silent\\beta\\bubble_bubble.png"
+                                    ],
+                  "buffer":  [
+                                 "card_portraits\\defect\\buffer.png"
+                             ],
+                  "bulk_up":  [
+                                  "card_portraits\\defect\\bulk_up.png",
+                                  "card_portraits\\defect\\beta\\bulk_up.png"
+                              ],
+                  "bullet_time":  [
+                                      "card_portraits\\silent\\bullet_time.png"
+                                  ],
+                  "bully":  [
+                                "card_portraits\\ironclad\\bully.png"
+                            ],
+                  "bulwark":  [
+                                  "card_portraits\\regent\\bulwark.png",
+                                  "card_portraits\\regent\\beta\\bulwark.png"
+                              ],
+                  "bundle_of_joy":  [
+                                        "card_portraits\\regent\\bundle_of_joy.png",
+                                        "card_portraits\\regent\\beta\\bundle_of_joy.png"
+                                    ],
+                  "burn":  [
+                               "card_portraits\\status\\burn.png"
+                           ],
+                  "burning_pact":  [
+                                       "card_portraits\\ironclad\\burning_pact.png"
+                                   ],
+                  "burst":  [
+                                "card_portraits\\silent\\burst.png"
+                            ],
+                  "bury":  [
+                               "card_portraits\\necrobinder\\bury.png",
+                               "card_portraits\\necrobinder\\beta\\bury.png"
+                           ],
+                  "byrd_swoop":  [
+                                     "card_portraits\\event\\byrd_swoop.png"
+                                 ],
+                  "byrdonis_egg":  [
+                                       "card_portraits\\quest\\byrdonis_egg.png"
+                                   ],
+                  "calamity":  [
+                                   "card_portraits\\colorless\\calamity.png",
+                                   "card_portraits\\colorless\\beta\\calamity.png"
+                               ],
+                  "calcify":  [
+                                  "card_portraits\\necrobinder\\calcify.png"
+                              ],
+                  "calculated_gamble":  [
+                                            "card_portraits\\silent\\calculated_gamble.png"
+                                        ],
+                  "call_of_the_void":  [
+                                           "card_portraits\\necrobinder\\call_of_the_void.png",
+                                           "card_portraits\\necrobinder\\beta\\call_of_the_void.png"
+                                       ],
+                  "calm":  [
+                               "card_portraits\\colorless\\calm.png"
+                           ],
+                  "caltrops":  [
+                                   "card_portraits\\event\\caltrops.png",
+                                   "card_portraits\\event\\beta\\caltrops.png"
+                               ],
+                  "capacitor":  [
+                                    "card_portraits\\defect\\capacitor.png"
+                                ],
+                  "capture_spirit":  [
+                                         "card_portraits\\necrobinder\\capture_spirit.png"
+                                     ],
+                  "cascade":  [
+                                  "card_portraits\\ironclad\\cascade.png",
+                                  "card_portraits\\ironclad\\beta\\cascade.png"
+                              ],
+                  "catastrophe":  [
+                                      "card_portraits\\colorless\\catastrophe.png",
+                                      "card_portraits\\colorless\\beta\\catastrophe.png"
+                                  ],
+                  "celestial_might":  [
+                                          "card_portraits\\regent\\celestial_might.png"
+                                      ],
+                  "chaos":  [
+                                "card_portraits\\defect\\chaos.png"
+                            ],
+                  "charge":  [
+                                 "card_portraits\\regent\\charge.png"
+                             ],
+                  "charge_battery":  [
+                                         "card_portraits\\defect\\charge_battery.png"
+                                     ],
+                  "child_of_the_stars":  [
+                                             "card_portraits\\regent\\child_of_the_stars.png",
+                                             "card_portraits\\regent\\beta\\child_of_the_stars.png"
+                                         ],
+                  "chill":  [
+                                "card_portraits\\defect\\chill.png"
+                            ],
+                  "cinder":  [
+                                 "card_portraits\\ironclad\\cinder.png"
+                             ],
+                  "clash":  [
+                                "card_portraits\\event\\beta\\clash.png"
+                            ],
+                  "claw":  [
+                               "card_portraits\\defect\\claw.png"
+                           ],
+                  "cleanse":  [
+                                  "card_portraits\\necrobinder\\cleanse.png"
+                              ],
+                  "cloak_and_dagger":  [
+                                           "card_portraits\\silent\\cloak_and_dagger.png"
+                                       ],
+                  "cloak_of_stars":  [
+                                         "card_portraits\\regent\\cloak_of_stars.png"
+                                     ],
+                  "clumsy":  [
+                                 "card_portraits\\curse\\clumsy.png"
+                             ],
+                  "cold_snap":  [
+                                    "card_portraits\\defect\\cold_snap.png"
+                                ],
+                  "collision_course":  [
+                                           "card_portraits\\regent\\collision_course.png",
+                                           "card_portraits\\regent\\beta\\collision_course.png"
+                                       ],
+                  "colossus":  [
+                                   "card_portraits\\ironclad\\colossus.png",
+                                   "card_portraits\\ironclad\\beta\\colossus.png"
+                               ],
+                  "comet":  [
+                                "card_portraits\\regent\\comet.png",
+                                "card_portraits\\regent\\beta\\comet.png"
+                            ],
+                  "compact":  [
+                                  "card_portraits\\defect\\beta\\compact.png"
+                              ],
+                  "compile_driver":  [
+                                         "card_portraits\\defect\\compile_driver.png"
+                                     ],
+                  "conflagration":  [
+                                        "card_portraits\\ironclad\\conflagration.png",
+                                        "card_portraits\\ironclad\\beta\\conflagration.png"
+                                    ],
+                  "conqueror":  [
+                                    "card_portraits\\regent\\conqueror.png",
+                                    "card_portraits\\regent\\beta\\conqueror.png"
+                                ],
+                  "consume":  [
+                                  "card_portraits\\defect\\consume.png"
+                              ],
+                  "consuming_shadow":  [
+                                           "card_portraits\\defect\\beta\\consuming_shadow.png"
+                                       ],
+                  "convergence":  [
+                                      "card_portraits\\regent\\convergence.png",
+                                      "card_portraits\\regent\\beta\\convergence.png"
+                                  ],
+                  "coolant":  [
+                                  "card_portraits\\defect\\coolant.png"
+                              ],
+                  "coolheaded":  [
+                                     "card_portraits\\defect\\coolheaded.png"
+                                 ],
+                  "coordinate":  [
+                                     "card_portraits\\colorless\\coordinate.png",
+                                     "card_portraits\\colorless\\beta\\coordinate.png"
+                                 ],
+                  "corpse_explosion":  [
+                                           "card_portraits\\silent\\corpse_explosion.png"
+                                       ],
+                  "corrosive_wave":  [
+                                         "card_portraits\\silent\\corrosive_wave.png",
+                                         "card_portraits\\silent\\beta\\corrosive_wave.png"
+                                     ],
+                  "corruption":  [
+                                     "card_portraits\\ironclad\\corruption.png"
+                                 ],
+                  "cosmic_indifference":  [
+                                              "card_portraits\\regent\\cosmic_indifference.png",
+                                              "card_portraits\\regent\\beta\\cosmic_indifference.png"
+                                          ],
+                  "countdown":  [
+                                    "card_portraits\\necrobinder\\countdown.png"
+                                ],
+                  "crash_landing":  [
+                                        "card_portraits\\regent\\crash_landing.png",
+                                        "card_portraits\\regent\\beta\\crash_landing.png"
+                                    ],
+                  "creative_ai":  [
+                                      "card_portraits\\defect\\creative_ai.png"
+                                  ],
+                  "crescent_spear":  [
+                                         "card_portraits\\regent\\crescent_spear.png"
+                                     ],
+                  "crimson_mantle":  [
+                                         "card_portraits\\ironclad\\crimson_mantle.png",
+                                         "card_portraits\\ironclad\\beta\\crimson_mantle.png"
+                                     ],
+                  "cruelty":  [
+                                  "card_portraits\\ironclad\\cruelty.png"
+                              ],
+                  "crush_under":  [
+                                      "card_portraits\\regent\\crush_under.png",
+                                      "card_portraits\\regent\\beta\\crush_under.png"
+                                  ],
+                  "curse_of_the_bell":  [
+                                            "card_portraits\\curse\\curse_of_the_bell.png"
+                                        ],
+                  "dagger_spray":  [
+                                       "card_portraits\\silent\\dagger_spray.png"
+                                   ],
+                  "dagger_throw":  [
+                                       "card_portraits\\silent\\dagger_throw.png"
+                                   ],
+                  "danse_macabre":  [
+                                        "card_portraits\\necrobinder\\danse_macabre.png",
+                                        "card_portraits\\necrobinder\\beta\\danse_macabre.png"
+                                    ],
+                  "dark_embrace":  [
+                                       "card_portraits\\ironclad\\dark_embrace.png"
+                                   ],
+                  "dark_shackles":  [
+                                        "card_portraits\\colorless\\dark_shackles.png"
+                                    ],
+                  "darkness":  [
+                                   "card_portraits\\defect\\darkness.png"
+                               ],
+                  "dash":  [
+                               "card_portraits\\silent\\dash.png"
+                           ],
+                  "dazed":  [
+                                "card_portraits\\status\\dazed.png"
+                            ],
+                  "deadly_poison":  [
+                                        "card_portraits\\silent\\deadly_poison.png"
+                                    ],
+                  "death_march":  [
+                                      "card_portraits\\necrobinder\\death_march.png"
+                                  ],
+                  "deathbringer":  [
+                                       "card_portraits\\necrobinder\\deathbringer.png"
+                                   ],
+                  "deaths_door":  [
+                                      "card_portraits\\necrobinder\\deaths_door.png",
+                                      "card_portraits\\necrobinder\\beta\\deaths_door.png"
+                                  ],
+                  "debilitate":  [
+                                     "card_portraits\\necrobinder\\debilitate.png",
+                                     "card_portraits\\necrobinder\\beta\\debilitate.png"
+                                 ],
+                  "debris":  [
+                                 "card_portraits\\status\\debris.png",
+                                 "card_portraits\\status\\beta\\debris.png"
+                             ],
+                  "debt":  [
+                               "card_portraits\\curse\\debt.png"
+                           ],
+                  "decay":  [
+                                "card_portraits\\curse\\decay.png"
+                            ],
+                  "decisions_decisions":  [
+                                              "card_portraits\\regent\\decisions_decisions.png",
+                                              "card_portraits\\regent\\beta\\decisions_decisions.png"
+                                          ],
+                  "deep_breath":  [
+                                      "card_portraits\\colorless\\deep_breath.png"
+                                  ],
+                  "defend_defect":  [
+                                        "card_portraits\\defect\\defend_defect.png"
+                                    ],
+                  "defend_ironclad":  [
+                                          "card_portraits\\ironclad\\defend_ironclad.png"
+                                      ],
+                  "defend_necrobinder":  [
+                                             "card_portraits\\necrobinder\\defend_necrobinder.png"
+                                         ],
+                  "defend_regent":  [
+                                        "card_portraits\\regent\\defend_regent.png"
+                                    ],
+                  "defend_silent":  [
+                                        "card_portraits\\silent\\defend_silent.png"
+                                    ],
+                  "defile":  [
+                                 "card_portraits\\necrobinder\\defile.png",
+                                 "card_portraits\\necrobinder\\beta\\defile.png"
+                             ],
+                  "deflect":  [
+                                  "card_portraits\\silent\\deflect.png"
+                              ],
+                  "defragment":  [
+                                     "card_portraits\\defect\\defragment.png"
+                                 ],
+                  "defy":  [
+                               "card_portraits\\necrobinder\\defy.png"
+                           ],
+                  "delay":  [
+                                "card_portraits\\necrobinder\\delay.png",
+                                "card_portraits\\necrobinder\\beta\\delay.png"
+                            ],
+                  "demesne":  [
+                                  "card_portraits\\necrobinder\\demesne.png",
+                                  "card_portraits\\necrobinder\\beta\\demesne.png"
+                              ],
+                  "demon_form":  [
+                                     "card_portraits\\ironclad\\demon_form.png"
+                                 ],
+                  "demonic_shield":  [
+                                         "card_portraits\\ironclad\\demonic_shield.png",
+                                         "card_portraits\\ironclad\\beta\\demonic_shield.png"
+                                     ],
+                  "devastate":  [
+                                    "card_portraits\\regent\\devastate.png",
+                                    "card_portraits\\regent\\beta\\devastate.png"
+                                ],
+                  "devour_life":  [
+                                      "card_portraits\\necrobinder\\devour_life.png",
+                                      "card_portraits\\necrobinder\\beta\\devour_life.png"
+                                  ],
+                  "dirge":  [
+                                "card_portraits\\necrobinder\\dirge.png",
+                                "card_portraits\\necrobinder\\beta\\dirge.png"
+                            ],
+                  "discovery":  [
+                                    "card_portraits\\colorless\\discovery.png"
+                                ],
+                  "disintegration":  [
+                                         "card_portraits\\token\\disintegration.png",
+                                         "card_portraits\\status\\beta\\disintegration.png"
+                                     ],
+                  "dismantle":  [
+                                    "card_portraits\\ironclad\\dismantle.png"
+                                ],
+                  "distraction":  [
+                                      "card_portraits\\event\\beta\\distraction.png"
+                                  ],
+                  "dodge_and_roll":  [
+                                         "card_portraits\\silent\\dodge_and_roll.png"
+                                     ],
+                  "dominate":  [
+                                   "card_portraits\\ironclad\\dominate.png"
+                               ],
+                  "double_energy":  [
+                                        "card_portraits\\defect\\double_energy.png"
+                                    ],
+                  "doubt":  [
+                                "card_portraits\\curse\\doubt.png"
+                            ],
+                  "drain_power":  [
+                                      "card_portraits\\necrobinder\\drain_power.png"
+                                  ],
+                  "dramatic_entrance":  [
+                                            "card_portraits\\colorless\\dramatic_entrance.png"
+                                        ],
+                  "dredge":  [
+                                 "card_portraits\\necrobinder\\dredge.png",
+                                 "card_portraits\\necrobinder\\beta\\dredge.png"
+                             ],
+                  "drum_of_battle":  [
+                                         "card_portraits\\ironclad\\drum_of_battle.png",
+                                         "card_portraits\\ironclad\\beta\\drum_of_battle.png"
+                                     ],
+                  "dual_wield":  [
+                                     "card_portraits\\event\\beta\\dual_wield.png"
+                                 ],
+                  "dualcast":  [
+                                   "card_portraits\\defect\\dualcast.png"
+                               ],
+                  "dying_star":  [
+                                     "card_portraits\\regent\\dying_star.png",
+                                     "card_portraits\\regent\\beta\\dying_star.png"
+                                 ],
+                  "echo_form":  [
+                                    "card_portraits\\defect\\echo_form.png"
+                                ],
+                  "echoing_slash":  [
+                                        "card_portraits\\silent\\echoing_slash.png"
+                                    ],
+                  "eidolon":  [
+                                  "card_portraits\\necrobinder\\eidolon.png",
+                                  "card_portraits\\necrobinder\\beta\\eidolon.png"
+                              ],
+                  "end_of_days":  [
+                                      "card_portraits\\necrobinder\\end_of_days.png"
+                                  ],
+                  "energy_surge":  [
+                                       "card_portraits\\defect\\energy_surge.png",
+                                       "card_portraits\\defect\\beta\\energy_surge.png"
+                                   ],
+                  "enfeebling_touch":  [
+                                           "card_portraits\\necrobinder\\enfeebling_touch.png",
+                                           "card_portraits\\necrobinder\\beta\\enfeebling_touch.png"
+                                       ],
+                  "enlightenment":  [
+                                        "card_portraits\\event\\enlightenment.png"
+                                    ],
+                  "enthralled":  [
+                                     "card_portraits\\curse\\enthralled.png",
+                                     "card_portraits\\curse\\beta\\enthralled.png"
+                                 ],
+                  "entrench":  [
+                                   "card_portraits\\event\\beta\\entrench.png"
+                               ],
+                  "entropy":  [
+                                  "card_portraits\\colorless\\entropy.png",
+                                  "card_portraits\\colorless\\beta\\entropy.png"
+                              ],
+                  "envenom":  [
+                                  "card_portraits\\silent\\envenom.png"
+                              ],
+                  "equilibrium":  [
+                                      "card_portraits\\colorless\\equilibrium.png"
+                                  ],
+                  "eradicate":  [
+                                    "card_portraits\\necrobinder\\eradicate.png"
+                                ],
+                  "escape_plan":  [
+                                      "card_portraits\\silent\\escape_plan.png"
+                                  ],
+                  "eternal_armor":  [
+                                        "card_portraits\\colorless\\eternal_armor.png"
+                                    ],
+                  "evil_eye":  [
+                                   "card_portraits\\ironclad\\evil_eye.png"
+                               ],
+                  "expect_a_fight":  [
+                                         "card_portraits\\ironclad\\expect_a_fight.png"
+                                     ],
+                  "expertise":  [
+                                    "card_portraits\\silent\\expertise.png"
+                                ],
+                  "expose":  [
+                                 "card_portraits\\silent\\expose.png"
+                             ],
+                  "expunger":  [
+                                   "card_portraits\\colorless\\expunger.png"
+                               ],
+                  "exterminate":  [
+                                      "card_portraits\\event\\exterminate.png"
+                                  ],
+                  "falling_star":  [
+                                       "card_portraits\\regent\\falling_star.png",
+                                       "card_portraits\\regent\\beta\\falling_star.png"
+                                   ],
+                  "fame_and_fortune":  [
+                                           "card_portraits\\colorless\\fame_and_fortune.png"
+                                       ],
+                  "fan_of_knives":  [
+                                        "card_portraits\\silent\\fan_of_knives.png"
+                                    ],
+                  "fasten":  [
+                                 "card_portraits\\colorless\\fasten.png",
+                                 "card_portraits\\colorless\\beta\\fasten.png"
+                             ],
+                  "fear":  [
+                               "card_portraits\\necrobinder\\fear.png"
+                           ],
+                  "feed":  [
+                               "card_portraits\\ironclad\\feed.png"
+                           ],
+                  "feeding_frenzy":  [
+                                         "card_portraits\\event\\feeding_frenzy.png",
+                                         "card_portraits\\event\\beta\\feeding_frenzy.png"
+                                     ],
+                  "feel_no_pain":  [
+                                       "card_portraits\\ironclad\\feel_no_pain.png"
+                                   ],
+                  "feral":  [
+                                "card_portraits\\defect\\beta\\feral.png"
+                            ],
+                  "fetch":  [
+                                "card_portraits\\necrobinder\\fetch.png"
+                            ],
+                  "fiend_fire":  [
+                                     "card_portraits\\ironclad\\fiend_fire.png"
+                                 ],
+                  "fight_me":  [
+                                   "card_portraits\\ironclad\\fight_me.png",
+                                   "card_portraits\\ironclad\\beta\\fight_me.png"
+                               ],
+                  "fight_through":  [
+                                        "card_portraits\\defect\\beta\\fight_through.png"
+                                    ],
+                  "finesse":  [
+                                  "card_portraits\\colorless\\finesse.png"
+                              ],
+                  "finisher":  [
+                                   "card_portraits\\silent\\finisher.png"
+                               ],
+                  "fission":  [
+                                  "card_portraits\\defect\\fission.png"
+                              ],
+                  "fisticuffs":  [
+                                     "card_portraits\\colorless\\fisticuffs.png",
+                                     "card_portraits\\colorless\\beta\\fisticuffs.png"
+                                 ],
+                  "flak_cannon":  [
+                                      "card_portraits\\defect\\flak_cannon.png",
+                                      "card_portraits\\defect\\beta\\flak_cannon.png"
+                                  ],
+                  "flame_barrier":  [
+                                        "card_portraits\\ironclad\\flame_barrier.png"
+                                    ],
+                  "flanking":  [
+                                   "card_portraits\\silent\\flanking.png"
+                               ],
+                  "flash_of_steel":  [
+                                         "card_portraits\\colorless\\flash_of_steel.png"
+                                     ],
+                  "flatten":  [
+                                  "card_portraits\\necrobinder\\flatten.png"
+                              ],
+                  "flechettes":  [
+                                     "card_portraits\\silent\\flechettes.png"
+                                 ],
+                  "flick_flack":  [
+                                      "card_portraits\\silent\\flick_flack.png"
+                                  ],
+                  "focused_strike":  [
+                                         "card_portraits\\defect\\focused_strike.png",
+                                         "card_portraits\\defect\\beta\\focused_strike.png"
+                                     ],
+                  "follow_through":  [
+                                         "card_portraits\\silent\\follow_through.png"
+                                     ],
+                  "folly":  [
+                                "card_portraits\\curse\\folly.png"
+                            ],
+                  "footwork":  [
+                                   "card_portraits\\silent\\footwork.png"
+                               ],
+                  "forbidden_grimoire":  [
+                                             "card_portraits\\necrobinder\\forbidden_grimoire.png",
+                                             "card_portraits\\necrobinder\\beta\\forbidden_grimoire.png"
+                                         ],
+                  "foregone_conclusion":  [
+                                              "card_portraits\\regent\\foregone_conclusion.png",
+                                              "card_portraits\\regent\\beta\\foregone_conclusion.png"
+                                          ],
+                  "forethought":  [
+                                      "card_portraits\\colorless\\forethought.png"
+                                  ],
+                  "forgotten_ritual":  [
+                                           "card_portraits\\ironclad\\forgotten_ritual.png"
+                                       ],
+                  "frantic_escape":  [
+                                         "card_portraits\\status\\frantic_escape.png",
+                                         "card_portraits\\status\\beta\\frantic_escape.png"
+                                     ],
+                  "friendship":  [
+                                     "card_portraits\\necrobinder\\friendship.png"
+                                 ],
+                  "ftl":  [
+                              "card_portraits\\defect\\ftl.png"
+                          ],
+                  "fuel":  [
+                               "card_portraits\\token\\beta\\fuel.png"
+                           ],
+                  "furnace":  [
+                                  "card_portraits\\regent\\furnace.png",
+                                  "card_portraits\\regent\\beta\\furnace.png"
+                              ],
+                  "fusion":  [
+                                 "card_portraits\\defect\\fusion.png"
+                             ],
+                  "gamma_blast":  [
+                                      "card_portraits\\regent\\gamma_blast.png",
+                                      "card_portraits\\regent\\beta\\gamma_blast.png"
+                                  ],
+                  "gang_up":  [
+                                  "card_portraits\\colorless\\beta\\gang_up.png"
+                              ],
+                  "gather_light":  [
+                                       "card_portraits\\regent\\gather_light.png",
+                                       "card_portraits\\regent\\beta\\gather_light.png"
+                                   ],
+                  "genesis":  [
+                                  "card_portraits\\regent\\genesis.png",
+                                  "card_portraits\\regent\\beta\\genesis.png"
+                              ],
+                  "genetic_algorithm":  [
+                                            "card_portraits\\defect\\genetic_algorithm.png"
+                                        ],
+                  "giant_rock":  [
+                                     "card_portraits\\token\\giant_rock.png",
+                                     "card_portraits\\token\\beta\\giant_rock.png"
+                                 ],
+                  "glacier":  [
+                                  "card_portraits\\defect\\glacier.png"
+                              ],
+                  "glasswork":  [
+                                    "card_portraits\\defect\\glasswork.png",
+                                    "card_portraits\\defect\\beta\\glasswork.png"
+                                ],
+                  "glimmer":  [
+                                  "card_portraits\\regent\\glimmer.png"
+                              ],
+                  "glimpse_beyond":  [
+                                         "card_portraits\\necrobinder\\glimpse_beyond.png",
+                                         "card_portraits\\necrobinder\\beta\\glimpse_beyond.png"
+                                     ],
+                  "glitterstream":  [
+                                        "card_portraits\\regent\\glitterstream.png"
+                                    ],
+                  "glow":  [
+                               "card_portraits\\regent\\glow.png",
+                               "card_portraits\\regent\\beta\\glow.png"
+                           ],
+                  "go_for_the_eyes":  [
+                                          "card_portraits\\defect\\go_for_the_eyes.png"
+                                      ],
+                  "gold_axe":  [
+                                   "card_portraits\\colorless\\gold_axe.png"
+                               ],
+                  "golden_axe":  [
+                                     "card_portraits\\colorless\\golden_axe.png"
+                                 ],
+                  "grand_finale":  [
+                                       "card_portraits\\silent\\grand_finale.png"
+                                   ],
+                  "grapple":  [
+                                  "card_portraits\\ironclad\\grapple.png"
+                              ],
+                  "grave_warden":  [
+                                       "card_portraits\\necrobinder\\grave_warden.png"
+                                   ],
+                  "graveblast":  [
+                                     "card_portraits\\necrobinder\\graveblast.png",
+                                     "card_portraits\\necrobinder\\beta\\graveblast.png"
+                                 ],
+                  "greed":  [
+                                "card_portraits\\curse\\greed.png",
+                                "card_portraits\\curse\\beta\\greed.png"
+                            ],
+                  "guards":  [
+                                 "card_portraits\\regent\\guards.png"
+                             ],
+                  "guiding_star":  [
+                                       "card_portraits\\regent\\guiding_star.png",
+                                       "card_portraits\\regent\\beta\\guiding_star.png"
+                                   ],
+                  "guilty":  [
+                                 "card_portraits\\curse\\guilty.png"
+                             ],
+                  "gunk_up":  [
+                                  "card_portraits\\defect\\gunk_up.png",
+                                  "card_portraits\\defect\\beta\\gunk_up.png"
+                              ],
+                  "hailstorm":  [
+                                    "card_portraits\\defect\\beta\\hailstorm.png"
+                                ],
+                  "hammer_time":  [
+                                      "card_portraits\\regent\\hammer_time.png",
+                                      "card_portraits\\regent\\beta\\hammer_time.png"
+                                  ],
+                  "hand_of_greed":  [
+                                        "card_portraits\\colorless\\hand_of_greed.png"
+                                    ],
+                  "hand_trick":  [
+                                     "card_portraits\\silent\\hand_trick.png"
+                                 ],
+                  "hang":  [
+                               "card_portraits\\necrobinder\\hang.png",
+                               "card_portraits\\necrobinder\\beta\\hang.png"
+                           ],
+                  "haunt":  [
+                                "card_portraits\\necrobinder\\haunt.png",
+                                "card_portraits\\necrobinder\\beta\\haunt.png"
+                            ],
+                  "havoc":  [
+                                "card_portraits\\ironclad\\havoc.png"
+                            ],
+                  "haze":  [
+                               "card_portraits\\silent\\haze.png",
+                               "card_portraits\\silent\\beta\\haze.png"
+                           ],
+                  "headbutt":  [
+                                   "card_portraits\\ironclad\\headbutt.png"
+                               ],
+                  "heavenly_drill":  [
+                                         "card_portraits\\regent\\heavenly_drill.png",
+                                         "card_portraits\\regent\\beta\\heavenly_drill.png"
+                                     ],
+                  "hegemony":  [
+                                   "card_portraits\\regent\\hegemony.png",
+                                   "card_portraits\\regent\\beta\\hegemony.png"
+                               ],
+                  "heirloom_hammer":  [
+                                          "card_portraits\\regent\\heirloom_hammer.png",
+                                          "card_portraits\\regent\\beta\\heirloom_hammer.png"
+                                      ],
+                  "helix_drill":  [
+                                      "card_portraits\\defect\\helix_drill.png",
+                                      "card_portraits\\defect\\beta\\helix_drill.png"
+                                  ],
+                  "hello_world":  [
+                                      "card_portraits\\event\\hello_world.png",
+                                      "card_portraits\\event\\beta\\hello_world.png"
+                                  ],
+                  "hellraiser":  [
+                                     "card_portraits\\ironclad\\hellraiser.png"
+                                 ],
+                  "hemokinesis":  [
+                                      "card_portraits\\ironclad\\hemokinesis.png"
+                                  ],
+                  "hidden_cache":  [
+                                       "card_portraits\\regent\\hidden_cache.png",
+                                       "card_portraits\\regent\\beta\\hidden_cache.png"
+                                   ],
+                  "hidden_daggers":  [
+                                         "card_portraits\\silent\\hidden_daggers.png",
+                                         "card_portraits\\silent\\beta\\hidden_daggers.png"
+                                     ],
+                  "hidden_gem":  [
+                                     "card_portraits\\colorless\\hidden_gem.png",
+                                     "card_portraits\\colorless\\beta\\hidden_gem.png"
+                                 ],
+                  "high_five":  [
+                                    "card_portraits\\necrobinder\\high_five.png"
+                                ],
+                  "hologram":  [
+                                   "card_portraits\\defect\\hologram.png"
+                               ],
+                  "hotfix":  [
+                                 "card_portraits\\defect\\beta\\hotfix.png"
+                             ],
+                  "howl_from_beyond":  [
+                                           "card_portraits\\ironclad\\howl_from_beyond.png"
+                                       ],
+                  "huddle_up":  [
+                                    "card_portraits\\colorless\\huddle_up.png",
+                                    "card_portraits\\colorless\\beta\\huddle_up.png"
+                                ],
+                  "hyperbeam":  [
+                                    "card_portraits\\defect\\hyperbeam.png"
+                                ],
+                  "i_am_invincible":  [
+                                          "card_portraits\\regent\\i_am_invincible.png",
+                                          "card_portraits\\regent\\beta\\i_am_invincible.png"
+                                      ],
+                  "ice_lance":  [
+                                    "card_portraits\\defect\\ice_lance.png",
+                                    "card_portraits\\defect\\beta\\ice_lance.png"
+                                ],
+                  "ignition":  [
+                                   "card_portraits\\defect\\ignition.png",
+                                   "card_portraits\\defect\\beta\\ignition.png"
+                               ],
+                  "impatience":  [
+                                     "card_portraits\\colorless\\impatience.png"
+                                 ],
+                  "impervious":  [
+                                     "card_portraits\\ironclad\\impervious.png"
+                                 ],
+                  "infection":  [
+                                    "card_portraits\\status\\infection.png",
+                                    "card_portraits\\status\\beta\\infection.png"
+                                ],
+                  "infernal_blade":  [
+                                         "card_portraits\\ironclad\\infernal_blade.png"
+                                     ],
+                  "inferno":  [
+                                  "card_portraits\\ironclad\\inferno.png"
+                              ],
+                  "infinite_blades":  [
+                                          "card_portraits\\silent\\infinite_blades.png"
+                                      ],
+                  "inflame":  [
+                                  "card_portraits\\ironclad\\inflame.png"
+                              ],
+                  "injury":  [
+                                 "card_portraits\\curse\\injury.png"
+                             ],
+                  "insight":  [
+                                  "card_portraits\\colorless\\insight.png"
+                              ],
+                  "intercept":  [
+                                    "card_portraits\\colorless\\intercept.png",
+                                    "card_portraits\\colorless\\beta\\intercept.png"
+                                ],
+                  "invoke":  [
+                                 "card_portraits\\necrobinder\\invoke.png",
+                                 "card_portraits\\necrobinder\\beta\\invoke.png"
+                             ],
+                  "iron_wave":  [
+                                    "card_portraits\\ironclad\\iron_wave.png"
+                                ],
+                  "iteration":  [
+                                    "card_portraits\\defect\\beta\\iteration.png"
+                                ],
+                  "jack_of_all_trades":  [
+                                             "card_portraits\\colorless\\jack_of_all_trades.png"
+                                         ],
+                  "jackpot":  [
+                                  "card_portraits\\colorless\\jackpot.png",
+                                  "card_portraits\\colorless\\beta\\jackpot.png"
+                              ],
+                  "jax":  [
+                              "card_portraits\\colorless\\jax.png"
+                          ],
+                  "juggernaut":  [
+                                     "card_portraits\\ironclad\\juggernaut.png"
+                                 ],
+                  "juggling":  [
+                                   "card_portraits\\ironclad\\juggling.png",
+                                   "card_portraits\\ironclad\\beta\\juggling.png"
+                               ],
+                  "kingly_kick":  [
+                                      "card_portraits\\regent\\kingly_kick.png"
+                                  ],
+                  "kingly_punch":  [
+                                       "card_portraits\\regent\\kingly_punch.png",
+                                       "card_portraits\\regent\\beta\\kingly_punch.png"
+                                   ],
+                  "knife_trap":  [
+                                     "card_portraits\\silent\\knife_trap.png",
+                                     "card_portraits\\silent\\beta\\knife_trap.png"
+                                 ],
+                  "knockdown":  [
+                                    "card_portraits\\colorless\\beta\\knockdown.png"
+                                ],
+                  "knockout_blow":  [
+                                        "card_portraits\\regent\\knockout_blow.png",
+                                        "card_portraits\\regent\\beta\\knockout_blow.png"
+                                    ],
+                  "know_thy_place":  [
+                                         "card_portraits\\regent\\know_thy_place.png",
+                                         "card_portraits\\regent\\beta\\know_thy_place.png"
+                                     ],
+                  "lantern_key":  [
+                                      "card_portraits\\quest\\lantern_key.png",
+                                      "card_portraits\\quest\\beta\\lantern_key.png"
+                                  ],
+                  "largesse":  [
+                                   "card_portraits\\regent\\largesse.png",
+                                   "card_portraits\\regent\\beta\\largesse.png"
+                               ],
+                  "leading_strike":  [
+                                         "card_portraits\\silent\\leading_strike.png",
+                                         "card_portraits\\silent\\beta\\leading_strike.png"
+                                     ],
+                  "leap":  [
+                               "card_portraits\\defect\\leap.png"
+                           ],
+                  "leg_sweep":  [
+                                    "card_portraits\\silent\\leg_sweep.png"
+                                ],
+                  "legion_of_bone":  [
+                                         "card_portraits\\necrobinder\\legion_of_bone.png",
+                                         "card_portraits\\necrobinder\\beta\\legion_of_bone.png"
+                                     ],
+                  "lethality":  [
+                                    "card_portraits\\necrobinder\\lethality.png",
+                                    "card_portraits\\necrobinder\\beta\\lethality.png"
+                                ],
+                  "lift":  [
+                               "card_portraits\\colorless\\beta\\lift.png"
+                           ],
+                  "lightning_mastery":  [
+                                            "card_portraits\\defect\\lightning_mastery.png"
+                                        ],
+                  "lightning_rod":  [
+                                        "card_portraits\\defect\\lightning_rod.png",
+                                        "card_portraits\\defect\\beta\\lightning_rod.png"
+                                    ],
+                  "limit_break":  [
+                                      "card_portraits\\ironclad\\limit_break.png"
+                                  ],
+                  "lock_on":  [
+                                  "card_portraits\\defect\\lock_on.png"
+                              ],
+                  "loop":  [
+                               "card_portraits\\defect\\loop.png"
+                           ],
+                  "luminesce":  [
+                                    "card_portraits\\token\\luminesce.png",
+                                    "card_portraits\\token\\beta\\luminesce.png"
+                                ],
+                  "lunar_blast":  [
+                                      "card_portraits\\regent\\lunar_blast.png",
+                                      "card_portraits\\regent\\beta\\lunar_blast.png"
+                                  ],
+                  "machine_learning":  [
+                                           "card_portraits\\defect\\machine_learning.png"
+                                       ],
+                  "mad_science_attack":  [
+                                             "card_portraits\\event\\mad_science_attack.png"
+                                         ],
+                  "mad_science_power":  [
+                                            "card_portraits\\event\\mad_science_power.png"
+                                        ],
+                  "mad_science_skill":  [
+                                            "card_portraits\\event\\mad_science_skill.png"
+                                        ],
+                  "make_it_so":  [
+                                     "card_portraits\\regent\\make_it_so.png",
+                                     "card_portraits\\regent\\beta\\make_it_so.png"
+                                 ],
+                  "malaise":  [
+                                  "card_portraits\\silent\\malaise.png"
+                              ],
+                  "mangle":  [
+                                 "card_portraits\\ironclad\\mangle.png"
+                             ],
+                  "manifest_authority":  [
+                                             "card_portraits\\regent\\manifest_authority.png",
+                                             "card_portraits\\regent\\beta\\manifest_authority.png"
+                                         ],
+                  "master_of_strategy":  [
+                                             "card_portraits\\colorless\\master_of_strategy.png"
+                                         ],
+                  "master_planner":  [
+                                         "card_portraits\\silent\\master_planner.png"
+                                     ],
+                  "maul":  [
+                               "card_portraits\\event\\maul.png",
+                               "card_portraits\\event\\beta\\maul.png"
+                           ],
+                  "mayhem":  [
+                                 "card_portraits\\colorless\\mayhem.png"
+                             ],
+                  "melancholy":  [
+                                     "card_portraits\\necrobinder\\melancholy.png"
+                                 ],
+                  "memento_mori":  [
+                                       "card_portraits\\silent\\memento_mori.png"
+                                   ],
+                  "metamorphosis":  [
+                                        "card_portraits\\event\\metamorphosis.png"
+                                    ],
+                  "meteor_shower":  [
+                                        "card_portraits\\regent\\meteor_shower.png"
+                                    ],
+                  "meteor_strike":  [
+                                        "card_portraits\\defect\\meteor_strike.png"
+                                    ],
+                  "mimic":  [
+                                "card_portraits\\colorless\\mimic.png",
+                                "card_portraits\\colorless\\beta\\mimic.png"
+                            ],
+                  "mind_blast":  [
+                                     "card_portraits\\colorless\\mind_blast.png"
+                                 ],
+                  "mind_rot":  [
+                                   "card_portraits\\token\\mind_rot.png",
+                                   "card_portraits\\status\\beta\\mind_rot.png"
+                               ],
+                  "minion_dive_bomb":  [
+                                           "card_portraits\\token\\minion_dive_bomb.png"
+                                       ],
+                  "minion_sacrifice":  [
+                                           "card_portraits\\token\\minion_sacrifice.png",
+                                           "card_portraits\\token\\beta\\minion_sacrifice.png"
+                                       ],
+                  "minion_strike":  [
+                                        "card_portraits\\token\\minion_strike.png",
+                                        "card_portraits\\token\\beta\\minion_strike.png"
+                                    ],
+                  "mirage":  [
+                                 "card_portraits\\silent\\mirage.png"
+                             ],
+                  "misery":  [
+                                 "card_portraits\\necrobinder\\misery.png",
+                                 "card_portraits\\necrobinder\\beta\\misery.png"
+                             ],
+                  "modded":  [
+                                 "card_portraits\\defect\\beta\\modded.png"
+                             ],
+                  "molten_fist":  [
+                                      "card_portraits\\ironclad\\molten_fist.png"
+                                  ],
+                  "momentum_strike":  [
+                                          "card_portraits\\defect\\momentum_strike.png"
+                                      ],
+                  "monarchs_gaze":  [
+                                        "card_portraits\\regent\\monarchs_gaze.png"
+                                    ],
+                  "monologue":  [
+                                    "card_portraits\\regent\\monologue.png",
+                                    "card_portraits\\regent\\beta\\monologue.png"
+                                ],
+                  "multi_cast":  [
+                                     "card_portraits\\defect\\multi_cast.png"
+                                 ],
+                  "murder":  [
+                                 "card_portraits\\silent\\murder.png",
+                                 "card_portraits\\silent\\beta\\murder.png"
+                             ],
+                  "necro_mastery":  [
+                                        "card_portraits\\necrobinder\\necro_mastery.png",
+                                        "card_portraits\\necrobinder\\beta\\necro_mastery.png"
+                                    ],
+                  "negative_pulse":  [
+                                         "card_portraits\\necrobinder\\negative_pulse.png"
+                                     ],
+                  "neows_fury":  [
+                                     "card_portraits\\event\\neows_fury.png"
+                                 ],
+                  "neurosurge":  [
+                                     "card_portraits\\necrobinder\\neurosurge.png",
+                                     "card_portraits\\necrobinder\\beta\\neurosurge.png"
+                                 ],
+                  "neutralize":  [
+                                     "card_portraits\\silent\\neutralize.png"
+                                 ],
+                  "neutron_aegis":  [
+                                        "card_portraits\\regent\\neutron_aegis.png",
+                                        "card_portraits\\regent\\beta\\neutron_aegis.png"
+                                    ],
+                  "nightmare":  [
+                                    "card_portraits\\silent\\nightmare.png"
+                                ],
+                  "no_escape":  [
+                                    "card_portraits\\necrobinder\\no_escape.png"
+                                ],
+                  "normality":  [
+                                    "card_portraits\\curse\\normality.png"
+                                ],
+                  "nostalgia":  [
+                                    "card_portraits\\colorless\\nostalgia.png",
+                                    "card_portraits\\colorless\\beta\\nostalgia.png"
+                                ],
+                  "noxious_fumes":  [
+                                        "card_portraits\\silent\\noxious_fumes.png"
+                                    ],
+                  "null":  [
+                               "card_portraits\\defect\\null.png"
+                           ],
+                  "oblivion":  [
+                                   "card_portraits\\necrobinder\\oblivion.png"
+                               ],
+                  "offering":  [
+                                   "card_portraits\\ironclad\\offering.png"
+                               ],
+                  "omnislice":  [
+                                    "card_portraits\\colorless\\omnislice.png",
+                                    "card_portraits\\colorless\\beta\\omnislice.png"
+                                ],
+                  "one_two_punch":  [
+                                        "card_portraits\\ironclad\\one_two_punch.png"
+                                    ],
+                  "orbit":  [
+                                "card_portraits\\regent\\orbit.png"
+                            ],
+                  "outbreak":  [
+                                   "card_portraits\\silent\\beta\\outbreak.png"
+                               ],
+                  "outmaneuver":  [
+                                      "card_portraits\\event\\beta\\outmaneuver.png"
+                                  ],
+                  "overclock":  [
+                                    "card_portraits\\defect\\overclock.png"
+                                ],
+                  "pacts_end":  [
+                                    "card_portraits\\ironclad\\pacts_end.png"
+                                ],
+                  "pagestorm":  [
+                                    "card_portraits\\necrobinder\\pagestorm.png",
+                                    "card_portraits\\necrobinder\\beta\\pagestorm.png"
+                                ],
+                  "pale_blue_dot":  [
+                                        "card_portraits\\regent\\pale_blue_dot.png",
+                                        "card_portraits\\regent\\beta\\pale_blue_dot.png"
+                                    ],
+                  "panache":  [
+                                  "card_portraits\\colorless\\panache.png"
+                              ],
+                  "panic_button":  [
+                                       "card_portraits\\colorless\\panic_button.png"
+                                   ],
+                  "parry":  [
+                                "card_portraits\\regent\\parry.png",
+                                "card_portraits\\regent\\beta\\parry.png"
+                            ],
+                  "parse":  [
+                                "card_portraits\\necrobinder\\parse.png"
+                            ],
+                  "particle_wall":  [
+                                        "card_portraits\\regent\\particle_wall.png"
+                                    ],
+                  "patter":  [
+                                 "card_portraits\\regent\\patter.png",
+                                 "card_portraits\\regent\\beta\\patter.png"
+                             ],
+                  "peck":  [
+                               "card_portraits\\event\\peck.png"
+                           ],
+                  "perfected_strike":  [
+                                           "card_portraits\\ironclad\\perfected_strike.png"
+                                       ],
+                  "phantom_blades":  [
+                                         "card_portraits\\silent\\phantom_blades.png",
+                                         "card_portraits\\silent\\beta\\phantom_blades.png"
+                                     ],
+                  "photon_cut":  [
+                                     "card_portraits\\regent\\photon_cut.png",
+                                     "card_portraits\\regent\\beta\\photon_cut.png"
+                                 ],
+                  "piercing_wail":  [
+                                        "card_portraits\\silent\\piercing_wail.png"
+                                    ],
+                  "pillage":  [
+                                  "card_portraits\\ironclad\\pillage.png",
+                                  "card_portraits\\ironclad\\beta\\pillage.png"
+                              ],
+                  "pillar_of_creation":  [
+                                             "card_portraits\\regent\\pillar_of_creation.png",
+                                             "card_portraits\\regent\\beta\\pillar_of_creation.png"
+                                         ],
+                  "pinpoint":  [
+                                   "card_portraits\\silent\\pinpoint.png"
+                               ],
+                  "poisoned_stab":  [
+                                        "card_portraits\\silent\\poisoned_stab.png"
+                                    ],
+                  "poke":  [
+                               "card_portraits\\necrobinder\\poke.png"
+                           ],
+                  "pommel_strike":  [
+                                        "card_portraits\\ironclad\\pommel_strike.png"
+                                    ],
+                  "poor_sleep":  [
+                                     "card_portraits\\curse\\poor_sleep.png",
+                                     "card_portraits\\curse\\beta\\poor_sleep.png"
+                                 ],
+                  "pounce":  [
+                                 "card_portraits\\silent\\pounce.png"
+                             ],
+                  "precise_cut":  [
+                                      "card_portraits\\silent\\precise_cut.png",
+                                      "card_portraits\\silent\\beta\\precise_cut.png"
+                                  ],
+                  "predator":  [
+                                   "card_portraits\\silent\\predator.png"
+                               ],
+                  "prep_time":  [
+                                    "card_portraits\\colorless\\prep_time.png",
+                                    "card_portraits\\colorless\\beta\\prep_time.png"
+                                ],
+                  "prepared":  [
+                                   "card_portraits\\silent\\prepared.png"
+                               ],
+                  "primal_force":  [
+                                       "card_portraits\\ironclad\\primal_force.png"
+                                   ],
+                  "production":  [
+                                     "card_portraits\\colorless\\production.png",
+                                     "card_portraits\\colorless\\beta\\production.png"
+                                 ],
+                  "prolong":  [
+                                  "card_portraits\\colorless\\prolong.png"
+                              ],
+                  "prophesize":  [
+                                     "card_portraits\\regent\\prophesize.png"
+                                 ],
+                  "protector":  [
+                                    "card_portraits\\necrobinder\\protector.png"
+                                ],
+                  "prowess":  [
+                                  "card_portraits\\colorless\\prowess.png",
+                                  "card_portraits\\colorless\\beta\\prowess.png"
+                              ],
+                  "pull_aggro":  [
+                                     "card_portraits\\necrobinder\\pull_aggro.png"
+                                 ],
+                  "pull_from_below":  [
+                                          "card_portraits\\necrobinder\\pull_from_below.png",
+                                          "card_portraits\\necrobinder\\beta\\pull_from_below.png"
+                                      ],
+                  "purity":  [
+                                 "card_portraits\\colorless\\purity.png"
+                             ],
+                  "putrefy":  [
+                                  "card_portraits\\necrobinder\\putrefy.png"
+                              ],
+                  "pyre":  [
+                               "card_portraits\\ironclad\\pyre.png"
+                           ],
+                  "quadcast":  [
+                                   "card_portraits\\defect\\quadcast.png",
+                                   "card_portraits\\defect\\beta\\quadcast.png"
+                               ],
+                  "quasar":  [
+                                 "card_portraits\\regent\\quasar.png",
+                                 "card_portraits\\regent\\beta\\quasar.png"
+                             ],
+                  "rabid":  [
+                                "card_portraits\\necrobinder\\rabid.png"
+                            ],
+                  "radiate":  [
+                                  "card_portraits\\regent\\radiate.png"
+                              ],
+                  "rage":  [
+                               "card_portraits\\ironclad\\rage.png"
+                           ],
+                  "rainbow":  [
+                                  "card_portraits\\defect\\rainbow.png"
+                              ],
+                  "rally":  [
+                                "card_portraits\\colorless\\rally.png",
+                                "card_portraits\\colorless\\beta\\rally.png"
+                            ],
+                  "rampage":  [
+                                  "card_portraits\\ironclad\\rampage.png"
+                              ],
+                  "rattle":  [
+                                 "card_portraits\\necrobinder\\rattle.png",
+                                 "card_portraits\\necrobinder\\beta\\rattle.png"
+                             ],
+                  "reanimate":  [
+                                    "card_portraits\\necrobinder\\reanimate.png"
+                                ],
+                  "reap":  [
+                               "card_portraits\\necrobinder\\reap.png",
+                               "card_portraits\\necrobinder\\beta\\reap.png"
+                           ],
+                  "reaper_form":  [
+                                      "card_portraits\\necrobinder\\reaper_form.png",
+                                      "card_portraits\\necrobinder\\beta\\reaper_form.png"
+                                  ],
+                  "reave":  [
+                                "card_portraits\\necrobinder\\reave.png"
+                            ],
+                  "reboot":  [
+                                 "card_portraits\\defect\\reboot.png"
+                             ],
+                  "rebound":  [
+                                  "card_portraits\\event\\beta\\rebound.png"
+                              ],
+                  "refine_blade":  [
+                                       "card_portraits\\regent\\refine_blade.png",
+                                       "card_portraits\\regent\\beta\\refine_blade.png"
+                                   ],
+                  "reflect":  [
+                                  "card_portraits\\regent\\reflect.png",
+                                  "card_portraits\\regent\\beta\\reflect.png"
+                              ],
+                  "reflex":  [
+                                 "card_portraits\\silent\\reflex.png"
+                             ],
+                  "refract":  [
+                                  "card_portraits\\defect\\refract.png",
+                                  "card_portraits\\defect\\beta\\refract.png"
+                              ],
+                  "regret":  [
+                                 "card_portraits\\curse\\regret.png"
+                             ],
+                  "relax":  [
+                                "card_portraits\\event\\relax.png",
+                                "card_portraits\\event\\beta\\relax.png"
+                            ],
+                  "rend":  [
+                               "card_portraits\\colorless\\rend.png",
+                               "card_portraits\\colorless\\beta\\rend.png"
+                           ],
+                  "reserves":  [
+                                   "card_portraits\\regent\\reserves.png"
+                               ],
+                  "resonance":  [
+                                    "card_portraits\\regent\\resonance.png",
+                                    "card_portraits\\regent\\beta\\resonance.png"
+                                ],
+                  "restlessness":  [
+                                       "card_portraits\\colorless\\restlessness.png"
+                                   ],
+                  "ricochet":  [
+                                   "card_portraits\\silent\\ricochet.png",
+                                   "card_portraits\\silent\\beta\\ricochet.png"
+                               ],
+                  "right_hand_hand":  [
+                                          "card_portraits\\necrobinder\\right_hand_hand.png",
+                                          "card_portraits\\necrobinder\\beta\\right_hand_hand.png"
+                                      ],
+                  "rip_and_tear":  [
+                                       "card_portraits\\event\\rip_and_tear.png"
+                                   ],
+                  "ritual_dagger":  [
+                                        "card_portraits\\colorless\\ritual_dagger.png"
+                                    ],
+                  "rocket_punch":  [
+                                       "card_portraits\\defect\\rocket_punch.png",
+                                       "card_portraits\\defect\\beta\\rocket_punch.png"
+                                   ],
+                  "rolling_boulder":  [
+                                          "card_portraits\\colorless\\rolling_boulder.png",
+                                          "card_portraits\\colorless\\beta\\rolling_boulder.png"
+                                      ],
+                  "royal_corona":  [
+                                       "card_portraits\\regent\\royal_corona.png"
+                                   ],
+                  "royal_gamble":  [
+                                       "card_portraits\\regent\\royal_gamble.png",
+                                       "card_portraits\\regent\\beta\\royal_gamble.png"
+                                   ],
+                  "royalties":  [
+                                    "card_portraits\\regent\\royalties.png",
+                                    "card_portraits\\regent\\beta\\royalties.png"
+                                ],
+                  "rupture":  [
+                                  "card_portraits\\ironclad\\rupture.png"
+                              ],
+                  "sacrifice":  [
+                                    "card_portraits\\necrobinder\\sacrifice.png"
+                                ],
+                  "safety":  [
+                                 "card_portraits\\colorless\\safety.png"
+                             ],
+                  "salvo":  [
+                                "card_portraits\\colorless\\salvo.png",
+                                "card_portraits\\colorless\\beta\\salvo.png"
+                            ],
+                  "scavenge":  [
+                                   "card_portraits\\defect\\scavenge.png",
+                                   "card_portraits\\necrobinder\\scavenge.png"
+                               ],
+                  "scourge":  [
+                                  "card_portraits\\necrobinder\\scourge.png"
+                              ],
+                  "scrape":  [
+                                 "card_portraits\\defect\\scrape.png"
+                             ],
+                  "scrawl":  [
+                                 "card_portraits\\colorless\\scrawl.png",
+                                 "card_portraits\\colorless\\beta\\scrawl.png"
+                             ],
+                  "sculpting_strike":  [
+                                           "card_portraits\\necrobinder\\sculpting_strike.png",
+                                           "card_portraits\\necrobinder\\beta\\sculpting_strike.png"
+                                       ],
+                  "seance":  [
+                                 "card_portraits\\necrobinder\\seance.png",
+                                 "card_portraits\\necrobinder\\beta\\seance.png"
+                             ],
+                  "second_wind":  [
+                                      "card_portraits\\ironclad\\second_wind.png"
+                                  ],
+                  "secret_technique":  [
+                                           "card_portraits\\colorless\\secret_technique.png"
+                                       ],
+                  "secret_weapon":  [
+                                        "card_portraits\\colorless\\secret_weapon.png"
+                                    ],
+                  "seek":  [
+                               "card_portraits\\defect\\seek.png"
+                           ],
+                  "seeker_strike":  [
+                                        "card_portraits\\colorless\\beta\\seeker_strike.png"
+                                    ],
+                  "seeking_edge":  [
+                                       "card_portraits\\regent\\seeking_edge.png",
+                                       "card_portraits\\regent\\beta\\seeking_edge.png"
+                                   ],
+                  "self_repair":  [
+                                      "card_portraits\\defect\\self_repair.png"
+                                  ],
+                  "sentry_mode":  [
+                                      "card_portraits\\necrobinder\\sentry_mode.png"
+                                  ],
+                  "serpent_form":  [
+                                       "card_portraits\\silent\\serpent_form.png",
+                                       "card_portraits\\silent\\beta\\serpent_form.png"
+                                   ],
+                  "setup_strike":  [
+                                       "card_portraits\\ironclad\\setup_strike.png"
+                                   ],
+                  "seven_stars":  [
+                                      "card_portraits\\regent\\seven_stars.png",
+                                      "card_portraits\\regent\\beta\\seven_stars.png"
+                                  ],
+                  "severance":  [
+                                    "card_portraits\\necrobinder\\severance.png",
+                                    "card_portraits\\necrobinder\\beta\\severance.png"
+                                ],
+                  "shadow_shield":  [
+                                        "card_portraits\\defect\\beta\\shadow_shield.png"
+                                    ],
+                  "shadow_step":  [
+                                      "card_portraits\\silent\\shadow_step.png"
+                                  ],
+                  "shadowmeld":  [
+                                     "card_portraits\\silent\\shadowmeld.png"
+                                 ],
+                  "shame":  [
+                                "card_portraits\\curse\\shame.png"
+                            ],
+                  "shared_fate":  [
+                                      "card_portraits\\necrobinder\\shared_fate.png"
+                                  ],
+                  "shatter":  [
+                                  "card_portraits\\defect\\beta\\shatter.png"
+                              ],
+                  "shining_strike":  [
+                                         "card_portraits\\regent\\shining_strike.png",
+                                         "card_portraits\\regent\\beta\\shining_strike.png"
+                                     ],
+                  "shiv":  [
+                               "card_portraits\\token\\shiv.png"
+                           ],
+                  "shockwave":  [
+                                    "card_portraits\\colorless\\shockwave.png",
+                                    "card_portraits\\colorless\\beta\\shockwave.png"
+                                ],
+                  "shroud":  [
+                                 "card_portraits\\necrobinder\\shroud.png",
+                                 "card_portraits\\necrobinder\\beta\\shroud.png"
+                             ],
+                  "shrug_it_off":  [
+                                       "card_portraits\\ironclad\\shrug_it_off.png"
+                                   ],
+                  "sic_em":  [
+                                 "card_portraits\\necrobinder\\sic_em.png",
+                                 "card_portraits\\necrobinder\\beta\\sic_em.png"
+                             ],
+                  "signal_boost":  [
+                                       "card_portraits\\defect\\signal_boost.png"
+                                   ],
+                  "skewer":  [
+                                 "card_portraits\\silent\\skewer.png"
+                             ],
+                  "skim":  [
+                               "card_portraits\\defect\\skim.png"
+                           ],
+                  "sleight_of_flesh":  [
+                                           "card_portraits\\necrobinder\\sleight_of_flesh.png",
+                                           "card_portraits\\necrobinder\\beta\\sleight_of_flesh.png"
+                                       ],
+                  "slice":  [
+                                "card_portraits\\silent\\slice.png"
+                            ],
+                  "slimed":  [
+                                 "card_portraits\\status\\slimed.png"
+                             ],
+                  "sloth":  [
+                                "card_portraits\\token\\sloth.png",
+                                "card_portraits\\token\\beta\\sloth.png"
+                            ],
+                  "smite":  [
+                                "card_portraits\\colorless\\smite.png"
+                            ],
+                  "smokestack":  [
+                                     "card_portraits\\defect\\beta\\smokestack.png"
+                                 ],
+                  "snakebite":  [
+                                    "card_portraits\\silent\\snakebite.png"
+                                ],
+                  "snap":  [
+                               "card_portraits\\necrobinder\\snap.png",
+                               "card_portraits\\necrobinder\\beta\\snap.png"
+                           ],
+                  "sneaky":  [
+                                 "card_portraits\\silent\\sneaky.png",
+                                 "card_portraits\\silent\\beta\\sneaky.png"
+                             ],
+                  "solar_strike":  [
+                                       "card_portraits\\regent\\solar_strike.png"
+                                   ],
+                  "soot":  [
+                               "card_portraits\\status\\soot.png",
+                               "card_portraits\\status\\beta\\soot.png"
+                           ],
+                  "soul":  [
+                               "card_portraits\\token\\soul.png",
+                               "card_portraits\\token\\beta\\soul.png"
+                           ],
+                  "soul_storm":  [
+                                     "card_portraits\\necrobinder\\soul_storm.png",
+                                     "card_portraits\\necrobinder\\beta\\soul_storm.png"
+                                 ],
+                  "sovereign_blade":  [
+                                          "card_portraits\\token\\sovereign_blade.png",
+                                          "card_portraits\\token\\beta\\sovereign_blade.png"
+                                      ],
+                  "sow":  [
+                              "card_portraits\\necrobinder\\sow.png",
+                              "card_portraits\\necrobinder\\beta\\sow.png"
+                          ],
+                  "spectrum_shift":  [
+                                         "card_portraits\\regent\\spectrum_shift.png",
+                                         "card_portraits\\regent\\beta\\spectrum_shift.png"
+                                     ],
+                  "speedster":  [
+                                    "card_portraits\\silent\\speedster.png",
+                                    "card_portraits\\silent\\beta\\speedster.png"
+                                ],
+                  "spinner":  [
+                                  "card_portraits\\defect\\beta\\spinner.png"
+                              ],
+                  "spirit_of_ash":  [
+                                        "card_portraits\\necrobinder\\spirit_of_ash.png",
+                                        "card_portraits\\necrobinder\\beta\\spirit_of_ash.png"
+                                    ],
+                  "spite":  [
+                                "card_portraits\\ironclad\\beta\\spite.png"
+                            ],
+                  "splash":  [
+                                 "card_portraits\\colorless\\splash.png",
+                                 "card_portraits\\colorless\\beta\\splash.png"
+                             ],
+                  "spoils_map":  [
+                                     "card_portraits\\quest\\spoils_map.png",
+                                     "card_portraits\\quest\\beta\\spoils_map.png"
+                                 ],
+                  "spoils_of_battle":  [
+                                           "card_portraits\\regent\\spoils_of_battle.png",
+                                           "card_portraits\\regent\\beta\\spoils_of_battle.png"
+                                       ],
+                  "spore_mind":  [
+                                     "card_portraits\\curse\\spore_mind.png",
+                                     "card_portraits\\curse\\beta\\spore_mind.png"
+                                 ],
+                  "spur":  [
+                               "card_portraits\\necrobinder\\spur.png"
+                           ],
+                  "squash":  [
+                                 "card_portraits\\event\\squash.png"
+                             ],
+                  "squeeze":  [
+                                  "card_portraits\\necrobinder\\squeeze.png",
+                                  "card_portraits\\necrobinder\\beta\\squeeze.png"
+                              ],
+                  "stack":  [
+                                "card_portraits\\event\\beta\\stack.png"
+                            ],
+                  "stampede":  [
+                                   "card_portraits\\ironclad\\stampede.png"
+                               ],
+                  "stardust":  [
+                                   "card_portraits\\regent\\stardust.png"
+                               ],
+                  "starlight_sword":  [
+                                          "card_portraits\\token\\starlight_sword.png"
+                                      ],
+                  "stoke":  [
+                                "card_portraits\\ironclad\\stoke.png"
+                            ],
+                  "stomp":  [
+                                "card_portraits\\ironclad\\stomp.png"
+                            ],
+                  "stone_armor":  [
+                                      "card_portraits\\ironclad\\stone_armor.png"
+                                  ],
+                  "storm":  [
+                                "card_portraits\\defect\\storm.png"
+                            ],
+                  "storm_of_steel":  [
+                                         "card_portraits\\silent\\storm_of_steel.png"
+                                     ],
+                  "strangle":  [
+                                   "card_portraits\\silent\\strangle.png",
+                                   "card_portraits\\silent\\beta\\strangle.png"
+                               ],
+                  "stratagem":  [
+                                    "card_portraits\\colorless\\stratagem.png",
+                                    "card_portraits\\colorless\\beta\\stratagem.png"
+                                ],
+                  "strike_defect":  [
+                                        "card_portraits\\defect\\strike_defect.png"
+                                    ],
+                  "strike_ironclad":  [
+                                          "card_portraits\\ironclad\\strike_ironclad.png"
+                                      ],
+                  "strike_necrobinder":  [
+                                             "card_portraits\\necrobinder\\strike_necrobinder.png"
+                                         ],
+                  "strike_regent":  [
+                                        "card_portraits\\regent\\strike_regent.png"
+                                    ],
+                  "strike_silent":  [
+                                        "card_portraits\\silent\\strike_silent.png"
+                                    ],
+                  "subroutine":  [
+                                     "card_portraits\\defect\\beta\\subroutine.png"
+                                 ],
+                  "sucker_punch":  [
+                                       "card_portraits\\silent\\sucker_punch.png"
+                                   ],
+                  "summon_forth":  [
+                                       "card_portraits\\regent\\summon_forth.png",
+                                       "card_portraits\\regent\\beta\\summon_forth.png"
+                                   ],
+                  "sunder":  [
+                                 "card_portraits\\defect\\sunder.png"
+                             ],
+                  "supercritical":  [
+                                        "card_portraits\\defect\\supercritical.png"
+                                    ],
+                  "supermassive":  [
+                                       "card_portraits\\regent\\supermassive.png",
+                                       "card_portraits\\regent\\beta\\supermassive.png"
+                                   ],
+                  "suppress":  [
+                                   "card_portraits\\silent\\suppress.png"
+                               ],
+                  "survivor":  [
+                                   "card_portraits\\silent\\survivor.png"
+                               ],
+                  "sweeping_beam":  [
+                                        "card_portraits\\defect\\sweeping_beam.png"
+                                    ],
+                  "sweeping_gaze":  [
+                                        "card_portraits\\token\\beta\\sweeping_gaze.png"
+                                    ],
+                  "sword_boomerang":  [
+                                          "card_portraits\\ironclad\\sword_boomerang.png"
+                                      ],
+                  "sword_sage":  [
+                                     "card_portraits\\regent\\sword_sage.png",
+                                     "card_portraits\\regent\\beta\\sword_sage.png"
+                                 ],
+                  "synchronize":  [
+                                      "card_portraits\\defect\\beta\\synchronize.png"
+                                  ],
+                  "synthesis":  [
+                                    "card_portraits\\defect\\beta\\synthesis.png"
+                                ],
+                  "tactician":  [
+                                    "card_portraits\\silent\\tactician.png"
+                                ],
+                  "tag_team":  [
+                                   "card_portraits\\colorless\\tag_team.png"
+                               ],
+                  "tank":  [
+                               "card_portraits\\ironclad\\tank.png",
+                               "card_portraits\\ironclad\\beta\\tank.png"
+                           ],
+                  "taunt":  [
+                                "card_portraits\\ironclad\\taunt.png"
+                            ],
+                  "tear_asunder":  [
+                                       "card_portraits\\ironclad\\tear_asunder.png"
+                                   ],
+                  "tempest":  [
+                                  "card_portraits\\defect\\tempest.png"
+                              ],
+                  "terraforming":  [
+                                       "card_portraits\\regent\\terraforming.png",
+                                       "card_portraits\\regent\\beta\\terraforming.png"
+                                   ],
+                  "tesla_coil":  [
+                                     "card_portraits\\defect\\tesla_coil.png",
+                                     "card_portraits\\defect\\beta\\tesla_coil.png"
+                                 ],
+                  "the_bomb":  [
+                                   "card_portraits\\colorless\\the_bomb.png"
+                               ],
+                  "the_gambit":  [
+                                     "card_portraits\\colorless\\the_gambit.png",
+                                     "card_portraits\\silent\\the_gambit.png"
+                                 ],
+                  "the_hunt":  [
+                                   "card_portraits\\silent\\the_hunt.png",
+                                   "card_portraits\\silent\\beta\\the_hunt.png"
+                               ],
+                  "the_scythe":  [
+                                     "card_portraits\\necrobinder\\the_scythe.png",
+                                     "card_portraits\\necrobinder\\beta\\the_scythe.png"
+                                 ],
+                  "the_sealed_throne":  [
+                                            "card_portraits\\regent\\the_sealed_throne.png",
+                                            "card_portraits\\regent\\beta\\the_sealed_throne.png"
+                                        ],
+                  "the_smith":  [
+                                    "card_portraits\\regent\\the_smith.png"
+                                ],
+                  "thinking_ahead":  [
+                                         "card_portraits\\colorless\\thinking_ahead.png"
+                                     ],
+                  "thrash":  [
+                                 "card_portraits\\ironclad\\thrash.png"
+                             ],
+                  "through_violence":  [
+                                           "card_portraits\\colorless\\through_violence.png"
+                                       ],
+                  "thrumming_hatchet":  [
+                                            "card_portraits\\colorless\\thrumming_hatchet.png"
+                                        ],
+                  "thunder":  [
+                                  "card_portraits\\defect\\thunder.png",
+                                  "card_portraits\\defect\\beta\\thunder.png"
+                              ],
+                  "thunder_strike":  [
+                                         "card_portraits\\defect\\thunder_strike.png"
+                                     ],
+                  "thunderclap":  [
+                                      "card_portraits\\ironclad\\thunderclap.png"
+                                  ],
+                  "times_up":  [
+                                   "card_portraits\\necrobinder\\times_up.png"
+                               ],
+                  "tools_of_the_trade":  [
+                                             "card_portraits\\silent\\tools_of_the_trade.png"
+                                         ],
+                  "toric_toughness":  [
+                                          "card_portraits\\event\\toric_toughness.png",
+                                          "card_portraits\\event\\beta\\toric_toughness.png"
+                                      ],
+                  "toxic":  [
+                                "card_portraits\\status\\toxic.png"
+                            ],
+                  "tracking":  [
+                                   "card_portraits\\silent\\tracking.png",
+                                   "card_portraits\\silent\\beta\\tracking.png"
+                               ],
+                  "transfigure":  [
+                                      "card_portraits\\necrobinder\\transfigure.png",
+                                      "card_portraits\\necrobinder\\beta\\transfigure.png"
+                                  ],
+                  "transmutation":  [
+                                        "card_portraits\\colorless\\transmutation.png"
+                                    ],
+                  "trash_to_treasure":  [
+                                            "card_portraits\\defect\\beta\\trash_to_treasure.png"
+                                        ],
+                  "tremble":  [
+                                  "card_portraits\\ironclad\\tremble.png"
+                              ],
+                  "trip":  [
+                               "card_portraits\\colorless\\trip.png"
+                           ],
+                  "true_grit":  [
+                                    "card_portraits\\ironclad\\true_grit.png"
+                                ],
+                  "turbo":  [
+                                "card_portraits\\defect\\turbo.png",
+                                "card_portraits\\defect\\beta\\turbo.png"
+                            ],
+                  "twin_strike":  [
+                                      "card_portraits\\ironclad\\twin_strike.png"
+                                  ],
+                  "tyranny":  [
+                                  "card_portraits\\regent\\tyranny.png",
+                                  "card_portraits\\regent\\beta\\tyranny.png"
+                              ],
+                  "ultimate_defend":  [
+                                          "card_portraits\\colorless\\ultimate_defend.png",
+                                          "card_portraits\\colorless\\beta\\ultimate_defend.png"
+                                      ],
+                  "ultimate_strike":  [
+                                          "card_portraits\\colorless\\ultimate_strike.png",
+                                          "card_portraits\\colorless\\beta\\ultimate_strike.png"
+                                      ],
+                  "undeath":  [
+                                  "card_portraits\\necrobinder\\undeath.png",
+                                  "card_portraits\\necrobinder\\beta\\undeath.png"
+                              ],
+                  "unleash":  [
+                                  "card_portraits\\necrobinder\\unleash.png"
+                              ],
+                  "unmovable":  [
+                                    "card_portraits\\ironclad\\unmovable.png",
+                                    "card_portraits\\ironclad\\beta\\unmovable.png"
+                                ],
+                  "unrelenting":  [
+                                      "card_portraits\\ironclad\\unrelenting.png"
+                                  ],
+                  "untouchable":  [
+                                      "card_portraits\\silent\\untouchable.png"
+                                  ],
+                  "up_my_sleeve":  [
+                                       "card_portraits\\silent\\up_my_sleeve.png",
+                                       "card_portraits\\silent\\beta\\up_my_sleeve.png"
+                                   ],
+                  "uppercut":  [
+                                   "card_portraits\\ironclad\\uppercut.png"
+                               ],
+                  "uproar":  [
+                                 "card_portraits\\defect\\uproar.png",
+                                 "card_portraits\\defect\\beta\\uproar.png"
+                             ],
+                  "veilpiercer":  [
+                                      "card_portraits\\necrobinder\\veilpiercer.png",
+                                      "card_portraits\\necrobinder\\beta\\veilpiercer.png"
+                                  ],
+                  "venerate":  [
+                                   "card_portraits\\regent\\venerate.png",
+                                   "card_portraits\\regent\\beta\\venerate.png"
+                               ],
+                  "vicious":  [
+                                  "card_portraits\\ironclad\\vicious.png",
+                                  "card_portraits\\ironclad\\beta\\vicious.png"
+                              ],
+                  "violence":  [
+                                   "card_portraits\\colorless\\violence.png"
+                               ],
+                  "void":  [
+                               "card_portraits\\status\\void.png"
+                           ],
+                  "void_form":  [
+                                    "card_portraits\\regent\\void_form.png",
+                                    "card_portraits\\regent\\beta\\void_form.png"
+                                ],
+                  "volley":  [
+                                 "card_portraits\\colorless\\beta\\volley.png"
+                             ],
+                  "voltaic":  [
+                                  "card_portraits\\defect\\beta\\voltaic.png"
+                              ],
+                  "waste_away":  [
+                                     "card_portraits\\token\\waste_away.png",
+                                     "card_portraits\\token\\beta\\waste_away.png"
+                                 ],
+                  "well_laid_plans":  [
+                                          "card_portraits\\silent\\well_laid_plans.png"
+                                      ],
+                  "whirlwind":  [
+                                    "card_portraits\\ironclad\\whirlwind.png"
+                                ],
+                  "whistle":  [
+                                  "card_portraits\\event\\whistle.png",
+                                  "card_portraits\\event\\beta\\whistle.png"
+                              ],
+                  "white_noise":  [
+                                      "card_portraits\\defect\\white_noise.png"
+                                  ],
+                  "wish":  [
+                               "card_portraits\\event\\wish.png"
+                           ],
+                  "wisp":  [
+                               "card_portraits\\necrobinder\\wisp.png",
+                               "card_portraits\\necrobinder\\beta\\wisp.png"
+                           ],
+                  "wound":  [
+                                "card_portraits\\status\\wound.png"
+                            ],
+                  "wraith_form":  [
+                                      "card_portraits\\silent\\wraith_form.png"
+                                  ],
+                  "wrath":  [
+                                "card_portraits\\colorless\\wrath.png"
+                            ],
+                  "writhe":  [
+                                 "card_portraits\\curse\\writhe.png"
+                             ],
+                  "wrought_in_war":  [
+                                         "card_portraits\\regent\\wrought_in_war.png",
+                                         "card_portraits\\regent\\beta\\wrought_in_war.png"
+                                     ],
+                  "zap":  [
+                              "card_portraits\\defect\\zap.png"
+                          ]
+              },
+    "relics":  {
+                   "akabeko":  [
+                                   "relics\\akabeko.png"
+                               ],
+                   "alchemical_coffer":  [
+                                             "relics\\alchemical_coffer.png"
+                                         ],
+                   "amethyst_aubergine":  [
+                                              "relics\\amethyst_aubergine.png"
+                                          ],
+                   "amphorae":  [
+                                    "relics\\amphorae.png"
+                                ],
+                   "anchor":  [
+                                  "relics\\anchor.png"
+                              ],
+                   "arcane_scroll":  [
+                                         "relics\\arcane_scroll.png"
+                                     ],
+                   "archaic_tooth":  [
+                                         "relics\\archaic_tooth.png"
+                                     ],
+                   "art_of_war":  [
+                                      "relics\\art_of_war.png"
+                                  ],
+                   "astrolabe":  [
+                                     "relics\\astrolabe.png"
+                                 ],
+                   "bag_of_marbles":  [
+                                          "relics\\bag_of_marbles.png"
+                                      ],
+                   "bag_of_preparation":  [
+                                              "relics\\bag_of_preparation.png"
+                                          ],
+                   "beating_remnant":  [
+                                           "relics\\beating_remnant.png"
+                                       ],
+                   "beautiful_bracelet":  [
+                                              "relics\\beautiful_bracelet.png",
+                                              "relics\\beta\\beautiful_bracelet.png"
+                                          ],
+                   "bellows":  [
+                                   "relics\\bellows.png"
+                               ],
+                   "belt_buckle":  [
+                                       "relics\\belt_buckle.png",
+                                       "relics\\beta\\belt_buckle.png"
+                                   ],
+                   "big_hat":  [
+                                   "relics\\big_hat.png"
+                               ],
+                   "big_mushroom":  [
+                                        "relics\\big_mushroom.png"
+                                    ],
+                   "biiig_hug":  [
+                                     "relics\\biiig_hug.png"
+                                 ],
+                   "bing_bong":  [
+                                     "relics\\bing_bong.png"
+                                 ],
+                   "black_blood":  [
+                                       "relics\\black_blood.png"
+                                   ],
+                   "black_star":  [
+                                      "relics\\black_star.png"
+                                  ],
+                   "blessed_antler":  [
+                                          "relics\\blessed_antler.png"
+                                      ],
+                   "blood_soaked_rose":  [
+                                             "relics\\blood_soaked_rose.png"
+                                         ],
+                   "blood_vial":  [
+                                      "relics\\blood_vial.png"
+                                  ],
+                   "bone_flute":  [
+                                      "relics\\bone_flute.png"
+                                  ],
+                   "bone_tea":  [
+                                    "relics\\bone_tea.png"
+                                ],
+                   "book_of_five_rings":  [
+                                              "relics\\book_of_five_rings.png"
+                                          ],
+                   "book_repair_knife":  [
+                                             "relics\\book_repair_knife.png"
+                                         ],
+                   "bookmark":  [
+                                    "relics\\bookmark.png"
+                                ],
+                   "booming_conch":  [
+                                         "relics\\booming_conch.png"
+                                     ],
+                   "bound_phylactery":  [
+                                            "relics\\bound_phylactery.png"
+                                        ],
+                   "bowler_hat":  [
+                                      "relics\\bowler_hat.png"
+                                  ],
+                   "bread":  [
+                                 "relics\\bread.png"
+                             ],
+                   "brilliant_scarf":  [
+                                           "relics\\brilliant_scarf.png",
+                                           "relics\\beta\\brilliant_scarf.png"
+                                       ],
+                   "brimstone":  [
+                                     "relics\\brimstone.png"
+                                 ],
+                   "broken_chain":  [
+                                        "relics\\beta\\broken_chain.png"
+                                    ],
+                   "bronze_scales":  [
+                                         "relics\\bronze_scales.png",
+                                         "relics\\beta\\bronze_scales.png"
+                                     ],
+                   "burning_blood":  [
+                                         "relics\\burning_blood.png"
+                                     ],
+                   "burning_sticks":  [
+                                          "relics\\burning_sticks.png"
+                                      ],
+                   "byrdpip":  [
+                                   "relics\\byrdpip.png"
+                               ],
+                   "calling_bell":  [
+                                        "relics\\calling_bell.png"
+                                    ],
+                   "candelabra":  [
+                                      "relics\\candelabra.png"
+                                  ],
+                   "captains_wheel":  [
+                                          "relics\\captains_wheel.png"
+                                      ],
+                   "cauldron":  [
+                                    "relics\\cauldron.png"
+                                ],
+                   "centennial_puzzle":  [
+                                             "relics\\centennial_puzzle.png"
+                                         ],
+                   "chandelier":  [
+                                      "relics\\chandelier.png"
+                                  ],
+                   "charons_ashes":  [
+                                         "relics\\charons_ashes.png"
+                                     ],
+                   "chemical_x":  [
+                                      "relics\\chemical_x.png"
+                                  ],
+                   "choices_paradox":  [
+                                           "relics\\choices_paradox.png"
+                                       ],
+                   "chosen_cheese":  [
+                                         "relics\\chosen_cheese.png"
+                                     ],
+                   "circlet":  [
+                                   "relics\\circlet.png"
+                               ],
+                   "claws":  [
+                                 "relics\\claws.png"
+                             ],
+                   "clipped_wing":  [
+                                        "relics\\beta\\clipped_wing.png"
+                                    ],
+                   "cloak_clasp":  [
+                                       "relics\\cloak_clasp.png",
+                                       "relics\\beta\\cloak_clasp.png"
+                                   ],
+                   "cracked_core":  [
+                                        "relics\\cracked_core.png"
+                                    ],
+                   "crossbow":  [
+                                    "relics\\crossbow.png"
+                                ],
+                   "cursed_pearl":  [
+                                        "relics\\cursed_pearl.png"
+                                    ],
+                   "darkstone_periapt":  [
+                                             "relics\\darkstone_periapt.png"
+                                         ],
+                   "data_disk":  [
+                                     "relics\\data_disk.png",
+                                     "relics\\beta\\data_disk.png"
+                                 ],
+                   "daughter_of_the_wind":  [
+                                                "relics\\daughter_of_the_wind.png"
+                                            ],
+                   "delicate_frond":  [
+                                          "relics\\delicate_frond.png"
+                                      ],
+                   "demon_tongue":  [
+                                        "relics\\demon_tongue.png"
+                                    ],
+                   "diamond_diadem":  [
+                                          "relics\\diamond_diadem.png"
+                                      ],
+                   "dingy_rug":  [
+                                     "relics\\dingy_rug.png"
+                                 ],
+                   "distinguished_cape":  [
+                                              "relics\\distinguished_cape.png"
+                                          ],
+                   "divine_destiny":  [
+                                          "relics\\divine_destiny.png"
+                                      ],
+                   "divine_right":  [
+                                        "relics\\divine_right.png"
+                                    ],
+                   "dollys_mirror":  [
+                                         "relics\\dollys_mirror.png"
+                                     ],
+                   "dragon_fruit":  [
+                                        "relics\\dragon_fruit.png"
+                                    ],
+                   "dream_catcher":  [
+                                         "relics\\dream_catcher.png",
+                                         "relics\\beta\\dream_catcher.png"
+                                     ],
+                   "driftwood":  [
+                                     "relics\\driftwood.png"
+                                 ],
+                   "dusty_tome":  [
+                                      "relics\\dusty_tome.png",
+                                      "relics\\beta\\dusty_tome.png"
+                                  ],
+                   "dybbuk_cube":  [
+                                       "relics\\beta\\dybbuk_cube.png"
+                                   ],
+                   "ectoplasm":  [
+                                     "relics\\ectoplasm.png",
+                                     "relics\\beta\\ectoplasm.png"
+                                 ],
+                   "electric_shrymp":  [
+                                           "relics\\electric_shrymp.png"
+                                       ],
+                   "ember_tea":  [
+                                     "relics\\ember_tea.png"
+                                 ],
+                   "emotion_chip":  [
+                                        "relics\\emotion_chip.png",
+                                        "relics\\beta\\emotion_chip.png"
+                                    ],
+                   "empty_cage":  [
+                                      "relics\\empty_cage.png"
+                                  ],
+                   "enormous_ring":  [
+                                         "relics\\beta\\enormous_ring.png"
+                                     ],
+                   "eternal_feather":  [
+                                           "relics\\eternal_feather.png"
+                                       ],
+                   "everburning_effigy":  [
+                                              "relics\\everburning_effigy.png"
+                                          ],
+                   "fake_anchor":  [
+                                       "relics\\fake_anchor.png"
+                                   ],
+                   "fake_blood_vial":  [
+                                           "relics\\fake_blood_vial.png"
+                                       ],
+                   "fake_happy_flower":  [
+                                             "relics\\fake_happy_flower.png"
+                                         ],
+                   "fake_lees_waffle":  [
+                                            "relics\\fake_lees_waffle.png"
+                                        ],
+                   "fake_mango":  [
+                                      "relics\\fake_mango.png"
+                                  ],
+                   "fake_merchants_rug":  [
+                                              "relics\\fake_merchants_rug.png"
+                                          ],
+                   "fake_orichalcum":  [
+                                           "relics\\fake_orichalcum.png"
+                                       ],
+                   "fake_snecko_eye":  [
+                                           "relics\\fake_snecko_eye.png"
+                                       ],
+                   "fake_strike_dummy":  [
+                                             "relics\\fake_strike_dummy.png"
+                                         ],
+                   "fake_venerable_tea_set":  [
+                                                  "relics\\fake_venerable_tea_set.png"
+                                              ],
+                   "fencing_manual":  [
+                                          "relics\\fencing_manual.png",
+                                          "relics\\beta\\fencing_manual.png"
+                                      ],
+                   "festive_popper":  [
+                                          "relics\\festive_popper.png"
+                                      ],
+                   "festive_popper_open":  [
+                                               "relics\\festive_popper_open.png"
+                                           ],
+                   "fiddle":  [
+                                  "relics\\fiddle.png"
+                              ],
+                   "flashlight":  [
+                                      "relics\\beta\\flashlight.png"
+                                  ],
+                   "forgotten_soul":  [
+                                          "relics\\forgotten_soul.png"
+                                      ],
+                   "fragrant_mushroom":  [
+                                             "relics\\fragrant_mushroom.png"
+                                         ],
+                   "fresnel_lens":  [
+                                        "relics\\fresnel_lens.png"
+                                    ],
+                   "frozen_egg":  [
+                                      "relics\\frozen_egg.png"
+                                  ],
+                   "funerary_mask":  [
+                                         "relics\\funerary_mask.png"
+                                     ],
+                   "fur_coat":  [
+                                    "relics\\fur_coat.png",
+                                    "relics\\beta\\fur_coat.png"
+                                ],
+                   "fyshing_float":  [
+                                         "relics\\fyshing_float.png"
+                                     ],
+                   "galactic_dust":  [
+                                         "relics\\galactic_dust.png"
+                                     ],
+                   "gambling_chip":  [
+                                         "relics\\gambling_chip.png"
+                                     ],
+                   "game_piece":  [
+                                      "relics\\game_piece.png"
+                                  ],
+                   "ghost_seed":  [
+                                      "relics\\ghost_seed.png",
+                                      "relics\\beta\\ghost_seed.png"
+                                  ],
+                   "girya":  [
+                                 "relics\\girya.png"
+                             ],
+                   "glass_eye":  [
+                                     "relics\\glass_eye.png"
+                                 ],
+                   "glitter":  [
+                                   "relics\\glitter.png"
+                               ],
+                   "gnarled_hammer":  [
+                                          "relics\\gnarled_hammer.png"
+                                      ],
+                   "gold_plated_cables":  [
+                                              "relics\\gold_plated_cables.png",
+                                              "relics\\beta\\gold_plated_cables.png"
+                                          ],
+                   "golden_compass":  [
+                                          "relics\\golden_compass.png"
+                                      ],
+                   "golden_pearl":  [
+                                        "relics\\golden_pearl.png"
+                                    ],
+                   "gorget":  [
+                                  "relics\\gorget.png"
+                              ],
+                   "gremlin_horn":  [
+                                        "relics\\gremlin_horn.png"
+                                    ],
+                   "hand_drill":  [
+                                      "relics\\hand_drill.png"
+                                  ],
+                   "happy_flower":  [
+                                        "relics\\happy_flower.png"
+                                    ],
+                   "helical_dart":  [
+                                        "relics\\helical_dart.png"
+                                    ],
+                   "history_course":  [
+                                          "relics\\history_course.png",
+                                          "relics\\beta\\history_course.png"
+                                      ],
+                   "horn_cleat":  [
+                                      "relics\\horn_cleat.png"
+                                  ],
+                   "ice_cream":  [
+                                     "relics\\ice_cream.png"
+                                 ],
+                   "infused_core":  [
+                                        "relics\\infused_core.png",
+                                        "relics\\beta\\infused_core.png"
+                                    ],
+                   "ink_bottle":  [
+                                      "relics\\ink_bottle.png"
+                                  ],
+                   "intimidating_helmet":  [
+                                               "relics\\intimidating_helmet.png"
+                                           ],
+                   "iron_club":  [
+                                     "relics\\iron_club.png"
+                                 ],
+                   "ivory_tile":  [
+                                      "relics\\ivory_tile.png"
+                                  ],
+                   "jeweled_mask":  [
+                                        "relics\\jeweled_mask.png"
+                                    ],
+                   "jewelry_box":  [
+                                       "relics\\jewelry_box.png"
+                                   ],
+                   "joss_paper":  [
+                                      "relics\\joss_paper.png"
+                                  ],
+                   "juzu_bracelet":  [
+                                         "relics\\juzu_bracelet.png"
+                                     ],
+                   "kifuda":  [
+                                  "relics\\kifuda.png"
+                              ],
+                   "kunai":  [
+                                 "relics\\kunai.png"
+                             ],
+                   "kusarigama":  [
+                                      "relics\\kusarigama.png"
+                                  ],
+                   "lantern":  [
+                                   "relics\\lantern.png"
+                               ],
+                   "lapis_lazuli":  [
+                                        "relics\\lapis_lazuli.png"
+                                    ],
+                   "large_capsule":  [
+                                         "relics\\large_capsule.png"
+                                     ],
+                   "lasting_candy":  [
+                                         "relics\\lasting_candy.png"
+                                     ],
+                   "laughing_stone":  [
+                                          "relics\\beta\\laughing_stone.png"
+                                      ],
+                   "lava_lamp":  [
+                                     "relics\\lava_lamp.png"
+                                 ],
+                   "lava_rock":  [
+                                     "relics\\lava_rock.png"
+                                 ],
+                   "lead_paperweight":  [
+                                            "relics\\lead_paperweight.png",
+                                            "relics\\beta\\lead_paperweight.png"
+                                        ],
+                   "leafy_poultice":  [
+                                          "relics\\leafy_poultice.png"
+                                      ],
+                   "lees_waffle":  [
+                                       "relics\\lees_waffle.png"
+                                   ],
+                   "letter_opener":  [
+                                         "relics\\letter_opener.png"
+                                     ],
+                   "lidar":  [
+                                 "relics\\beta\\lidar.png"
+                             ],
+                   "little_ghost":  [
+                                        "relics\\beta\\little_ghost.png"
+                                    ],
+                   "lizard_tail":  [
+                                       "relics\\lizard_tail.png"
+                                   ],
+                   "looming_fruit":  [
+                                         "relics\\looming_fruit.png"
+                                     ],
+                   "looming_fruit_2":  [
+                                           "relics\\looming_fruit_2.png"
+                                       ],
+                   "lords_parasol":  [
+                                         "relics\\lords_parasol.png"
+                                     ],
+                   "lost_coffer":  [
+                                       "relics\\lost_coffer.png"
+                                   ],
+                   "lost_wisp":  [
+                                     "relics\\lost_wisp.png"
+                                 ],
+                   "lucky_fysh":  [
+                                      "relics\\lucky_fysh.png"
+                                  ],
+                   "lunar_pastry":  [
+                                        "relics\\lunar_pastry.png"
+                                    ],
+                   "mangled_tiara":  [
+                                         "relics\\mangled_tiara.png"
+                                     ],
+                   "mango":  [
+                                 "relics\\mango.png"
+                             ],
+                   "massive_scroll":  [
+                                          "relics\\massive_scroll.png"
+                                      ],
+                   "masters_teachings":  [
+                                             "relics\\beta\\masters_teachings.png"
+                                         ],
+                   "maw_bank":  [
+                                    "relics\\maw_bank.png"
+                                ],
+                   "meal_ticket":  [
+                                       "relics\\meal_ticket.png"
+                                   ],
+                   "meat_cleaver":  [
+                                        "relics\\meat_cleaver.png"
+                                    ],
+                   "meat_on_the_bone":  [
+                                            "relics\\meat_on_the_bone.png"
+                                        ],
+                   "medical_kit":  [
+                                       "relics\\medical_kit.png"
+                                   ],
+                   "medicinal_pouch":  [
+                                           "relics\\medicinal_pouch.png"
+                                       ],
+                   "membership_card":  [
+                                           "relics\\membership_card.png"
+                                       ],
+                   "merchants_robes":  [
+                                           "relics\\beta\\merchants_robes.png"
+                                       ],
+                   "mercury_hourglass":  [
+                                             "relics\\mercury_hourglass.png"
+                                         ],
+                   "metronome":  [
+                                     "relics\\metronome.png",
+                                     "relics\\beta\\metronome.png"
+                                 ],
+                   "mini_regent":  [
+                                       "relics\\mini_regent.png"
+                                   ],
+                   "miniature_cannon":  [
+                                            "relics\\miniature_cannon.png"
+                                        ],
+                   "miniature_tent":  [
+                                          "relics\\miniature_tent.png",
+                                          "relics\\beta\\miniature_tent.png"
+                                      ],
+                   "molten_egg":  [
+                                      "relics\\molten_egg.png"
+                                  ],
+                   "mr_struggles":  [
+                                        "relics\\mr_struggles.png"
+                                    ],
+                   "mummified_hand":  [
+                                          "relics\\mummified_hand.png"
+                                      ],
+                   "music_box":  [
+                                     "relics\\music_box.png"
+                                 ],
+                   "my_mantle":  [
+                                     "relics\\beta\\my_mantle.png"
+                                 ],
+                   "mysterious_cocoon":  [
+                                             "relics\\mysterious_cocoon.png"
+                                         ],
+                   "mystic_lighter":  [
+                                          "relics\\mystic_lighter.png"
+                                      ],
+                   "neows_lament":  [
+                                        "relics\\neows_lament.png"
+                                    ],
+                   "neows_torment":  [
+                                         "relics\\neows_torment.png"
+                                     ],
+                   "new_leaf":  [
+                                    "relics\\new_leaf.png"
+                                ],
+                   "ninja_scroll":  [
+                                        "relics\\ninja_scroll.png",
+                                        "relics\\beta\\ninja_scroll.png"
+                                    ],
+                   "nunchaku":  [
+                                    "relics\\nunchaku.png"
+                                ],
+                   "nutritious_oyster":  [
+                                             "relics\\nutritious_oyster.png"
+                                         ],
+                   "nutritious_soup":  [
+                                           "relics\\nutritious_soup.png"
+                                       ],
+                   "oddly_smooth_stone":  [
+                                              "relics\\oddly_smooth_stone.png"
+                                          ],
+                   "old_coin":  [
+                                    "relics\\old_coin.png"
+                                ],
+                   "orange_dough":  [
+                                        "relics\\orange_dough.png"
+                                    ],
+                   "orichalcum":  [
+                                      "relics\\orichalcum.png"
+                                  ],
+                   "ornamental_fan":  [
+                                          "relics\\ornamental_fan.png"
+                                      ],
+                   "orrery":  [
+                                  "relics\\orrery.png"
+                              ],
+                   "oversized_watch":  [
+                                           "relics\\oversized_watch.png"
+                                       ],
+                   "paels_blood":  [
+                                       "relics\\paels_blood.png"
+                                   ],
+                   "paels_claw":  [
+                                      "relics\\paels_claw.png"
+                                  ],
+                   "paels_eye":  [
+                                     "relics\\paels_eye.png"
+                                 ],
+                   "paels_flesh":  [
+                                       "relics\\paels_flesh.png",
+                                       "relics\\beta\\paels_flesh.png"
+                                   ],
+                   "paels_growth":  [
+                                        "relics\\paels_growth.png"
+                                    ],
+                   "paels_horn":  [
+                                      "relics\\paels_horn.png"
+                                  ],
+                   "paels_legion":  [
+                                        "relics\\paels_legion.png"
+                                    ],
+                   "paels_tears":  [
+                                       "relics\\paels_tears.png",
+                                       "relics\\beta\\paels_tears.png"
+                                   ],
+                   "paels_tooth":  [
+                                       "relics\\paels_tooth.png"
+                                   ],
+                   "paels_wing":  [
+                                      "relics\\paels_wing.png"
+                                  ],
+                   "pandoras_box":  [
+                                        "relics\\pandoras_box.png"
+                                    ],
+                   "pantograph":  [
+                                      "relics\\pantograph.png"
+                                  ],
+                   "paper_krane":  [
+                                       "relics\\paper_krane.png"
+                                   ],
+                   "paper_phrog":  [
+                                       "relics\\paper_phrog.png"
+                                   ],
+                   "parrying_dagger":  [
+                                           "relics\\parrying_dagger.png"
+                                       ],
+                   "parrying_shield":  [
+                                           "relics\\parrying_shield.png"
+                                       ],
+                   "pear":  [
+                                "relics\\pear.png"
+                            ],
+                   "pen_nib":  [
+                                   "relics\\pen_nib.png"
+                               ],
+                   "pendulum":  [
+                                    "relics\\pendulum.png",
+                                    "relics\\beta\\pendulum.png"
+                                ],
+                   "permafrost":  [
+                                      "relics\\permafrost.png"
+                                  ],
+                   "petrified_toad":  [
+                                          "relics\\petrified_toad.png"
+                                      ],
+                   "philosophers_stone":  [
+                                              "relics\\philosophers_stone.png",
+                                              "relics\\beta\\philosophers_stone.png"
+                                          ],
+                   "phylactery_unbound":  [
+                                              "relics\\phylactery_unbound.png",
+                                              "relics\\beta\\phylactery_unbound.png"
+                                          ],
+                   "planisphere":  [
+                                       "relics\\planisphere.png"
+                                   ],
+                   "pocketwatch":  [
+                                       "relics\\pocketwatch.png"
+                                   ],
+                   "pollinous_core":  [
+                                          "relics\\pollinous_core.png",
+                                          "relics\\beta\\pollinous_core.png"
+                                      ],
+                   "pomander":  [
+                                    "relics\\pomander.png"
+                                ],
+                   "potion_belt":  [
+                                       "relics\\potion_belt.png"
+                                   ],
+                   "power_cell":  [
+                                      "relics\\power_cell.png"
+                                  ],
+                   "prayer_wheel":  [
+                                        "relics\\prayer_wheel.png"
+                                    ],
+                   "precarious_shears":  [
+                                             "relics\\precarious_shears.png"
+                                         ],
+                   "precise_scissors":  [
+                                            "relics\\precise_scissors.png"
+                                        ],
+                   "preserved_fog":  [
+                                         "relics\\preserved_fog.png"
+                                     ],
+                   "prismatic_gem":  [
+                                         "relics\\prismatic_gem.png"
+                                     ],
+                   "pumpkin_candle":  [
+                                          "relics\\pumpkin_candle.png"
+                                      ],
+                   "punch_dagger":  [
+                                        "relics\\punch_dagger.png"
+                                    ],
+                   "radiant_pearl":  [
+                                         "relics\\radiant_pearl.png"
+                                     ],
+                   "rainbow_ring":  [
+                                        "relics\\rainbow_ring.png"
+                                    ],
+                   "razor_tooth":  [
+                                       "relics\\razor_tooth.png"
+                                   ],
+                   "red_mask":  [
+                                    "relics\\red_mask.png",
+                                    "relics\\beta\\red_mask.png"
+                                ],
+                   "red_skull":  [
+                                     "relics\\red_skull.png"
+                                 ],
+                   "regal_pillow":  [
+                                        "relics\\regal_pillow.png"
+                                    ],
+                   "regalite":  [
+                                    "relics\\regalite.png"
+                                ],
+                   "reptile_trinket":  [
+                                           "relics\\reptile_trinket.png"
+                                       ],
+                   "ring_of_the_drake":  [
+                                             "relics\\ring_of_the_drake.png"
+                                         ],
+                   "ring_of_the_snake":  [
+                                             "relics\\ring_of_the_snake.png"
+                                         ],
+                   "ringing_triangle":  [
+                                            "relics\\ringing_triangle.png",
+                                            "relics\\beta\\ringing_triangle.png"
+                                        ],
+                   "ripple_basin":  [
+                                        "relics\\ripple_basin.png"
+                                    ],
+                   "royal_poison":  [
+                                        "relics\\royal_poison.png"
+                                    ],
+                   "royal_scepter":  [
+                                         "relics\\royal_scepter.png"
+                                     ],
+                   "royal_stamp":  [
+                                       "relics\\royal_stamp.png"
+                                   ],
+                   "ruined_helmet":  [
+                                         "relics\\ruined_helmet.png"
+                                     ],
+                   "runic_capacitor":  [
+                                           "relics\\runic_capacitor.png",
+                                           "relics\\beta\\runic_capacitor.png"
+                                       ],
+                   "runic_cube":  [
+                                      "relics\\runic_cube.png"
+                                  ],
+                   "runic_pyramid":  [
+                                         "relics\\runic_pyramid.png"
+                                     ],
+                   "sai":  [
+                               "relics\\sai.png"
+                           ],
+                   "sand_castle":  [
+                                       "relics\\sand_castle.png"
+                                   ],
+                   "screaming_flagon":  [
+                                            "relics\\screaming_flagon.png"
+                                        ],
+                   "scroll_boxes":  [
+                                        "relics\\scroll_boxes.png"
+                                    ],
+                   "sea_glass":  [
+                                     "relics\\sea_glass.png"
+                                 ],
+                   "seal_of_gold":  [
+                                        "relics\\seal_of_gold.png"
+                                    ],
+                   "seethe":  [
+                                  "relics\\beta\\seethe.png"
+                              ],
+                   "self_forming_clay":  [
+                                             "relics\\self_forming_clay.png"
+                                         ],
+                   "sere_talon":  [
+                                      "relics\\sere_talon.png"
+                                  ],
+                   "shovel":  [
+                                  "relics\\shovel.png"
+                              ],
+                   "shuriken":  [
+                                    "relics\\shuriken.png"
+                                ],
+                   "signet_ring":  [
+                                       "relics\\signet_ring.png"
+                                   ],
+                   "silver_crucible":  [
+                                           "relics\\silver_crucible.png"
+                                       ],
+                   "singing_bowl":  [
+                                        "relics\\singing_bowl.png"
+                                    ],
+                   "sling_of_courage":  [
+                                            "relics\\sling_of_courage.png"
+                                        ],
+                   "small_capsule":  [
+                                         "relics\\small_capsule.png"
+                                     ],
+                   "snecko_eye":  [
+                                      "relics\\snecko_eye.png"
+                                  ],
+                   "snecko_skull":  [
+                                        "relics\\snecko_skull.png",
+                                        "relics\\beta\\snecko_skull.png"
+                                    ],
+                   "soup_recipe":  [
+                                       "relics\\soup_recipe.png"
+                                   ],
+                   "sozu":  [
+                                "relics\\sozu.png"
+                            ],
+                   "sparkling_rouge":  [
+                                           "relics\\sparkling_rouge.png"
+                                       ],
+                   "spiked_gauntlets":  [
+                                            "relics\\spiked_gauntlets.png"
+                                        ],
+                   "starter_flare":  [
+                                         "relics\\beta\\starter_flare.png"
+                                     ],
+                   "stone_calendar":  [
+                                          "relics\\stone_calendar.png"
+                                      ],
+                   "stone_cracker":  [
+                                         "relics\\stone_cracker.png"
+                                     ],
+                   "stone_humidifier":  [
+                                            "relics\\stone_humidifier.png"
+                                        ],
+                   "stone_ring":  [
+                                      "relics\\stone_ring.png"
+                                  ],
+                   "storybook":  [
+                                     "relics\\storybook.png"
+                                 ],
+                   "strawberry":  [
+                                      "relics\\strawberry.png"
+                                  ],
+                   "strike_dummy":  [
+                                        "relics\\strike_dummy.png"
+                                    ],
+                   "sturdy_clamp":  [
+                                        "relics\\sturdy_clamp.png"
+                                    ],
+                   "sword_of_jade":  [
+                                         "relics\\sword_of_jade.png"
+                                     ],
+                   "sword_of_stone":  [
+                                          "relics\\sword_of_stone.png"
+                                      ],
+                   "symbiotic_virus":  [
+                                           "relics\\symbiotic_virus.png",
+                                           "relics\\beta\\symbiotic_virus.png"
+                                       ],
+                   "tanxs_whistle":  [
+                                         "relics\\tanxs_whistle.png",
+                                         "relics\\beta\\tanxs_whistle.png"
+                                     ],
+                   "tea_of_discourtesy":  [
+                                              "relics\\tea_of_discourtesy.png"
+                                          ],
+                   "tezcataras_candle":  [
+                                             "relics\\tezcataras_candle.png"
+                                         ],
+                   "the_abacus":  [
+                                      "relics\\the_abacus.png"
+                                  ],
+                   "the_boot":  [
+                                    "relics\\the_boot.png",
+                                    "relics\\beta\\the_boot.png"
+                                ],
+                   "the_courier":  [
+                                       "relics\\the_courier.png"
+                                   ],
+                   "throwing_axe":  [
+                                        "relics\\throwing_axe.png"
+                                    ],
+                   "tingsha":  [
+                                   "relics\\tingsha.png"
+                               ],
+                   "tiny_mailbox":  [
+                                        "relics\\tiny_mailbox.png"
+                                    ],
+                   "toasty_mittens":  [
+                                          "relics\\toasty_mittens.png"
+                                      ],
+                   "toolbox":  [
+                                   "relics\\toolbox.png"
+                               ],
+                   "top_hat":  [
+                                   "relics\\beta\\top_hat.png"
+                               ],
+                   "touch_of_orobas":  [
+                                           "relics\\touch_of_orobas.png"
+                                       ],
+                   "tough_bandages":  [
+                                          "relics\\tough_bandages.png"
+                                      ],
+                   "toxic_egg":  [
+                                     "relics\\toxic_egg.png"
+                                 ],
+                   "toy_box":  [
+                                   "relics\\toy_box.png"
+                               ],
+                   "tri_boomerang":  [
+                                         "relics\\tri_boomerang.png"
+                                     ],
+                   "tungsten_rod":  [
+                                        "relics\\tungsten_rod.png"
+                                    ],
+                   "tuning_fork":  [
+                                       "relics\\tuning_fork.png"
+                                   ],
+                   "twisted_funnel":  [
+                                          "relics\\twisted_funnel.png",
+                                          "relics\\beta\\twisted_funnel.png"
+                                      ],
+                   "unceasing_top":  [
+                                         "relics\\unceasing_top.png"
+                                     ],
+                   "undulating_mass":  [
+                                           "relics\\undulating_mass.png"
+                                       ],
+                   "undying_sigil":  [
+                                         "relics\\undying_sigil.png"
+                                     ],
+                   "unsettling_lamp":  [
+                                           "relics\\unsettling_lamp.png"
+                                       ],
+                   "vajra":  [
+                                 "relics\\vajra.png"
+                             ],
+                   "vakuus_cape":  [
+                                       "relics\\vakuus_cape.png"
+                                   ],
+                   "vambrace":  [
+                                    "relics\\vambrace.png"
+                                ],
+                   "velvet_choker":  [
+                                         "relics\\velvet_choker.png",
+                                         "relics\\beta\\velvet_choker.png"
+                                     ],
+                   "venerable_tea_set":  [
+                                             "relics\\venerable_tea_set.png"
+                                         ],
+                   "very_hot_cocoa":  [
+                                          "relics\\very_hot_cocoa.png"
+                                      ],
+                   "vexing_puzzlebox":  [
+                                            "relics\\vexing_puzzlebox.png"
+                                        ],
+                   "vitruvian_minion":  [
+                                            "relics\\vitruvian_minion.png",
+                                            "relics\\beta\\vitruvian_minion.png"
+                                        ],
+                   "war_hammer":  [
+                                      "relics\\war_hammer.png"
+                                  ],
+                   "war_paint":  [
+                                     "relics\\war_paint.png"
+                                 ],
+                   "whetstone":  [
+                                     "relics\\whetstone.png"
+                                 ],
+                   "whispering_earring":  [
+                                              "relics\\whispering_earring.png"
+                                          ],
+                   "white_beast_statue":  [
+                                              "relics\\white_beast_statue.png"
+                                          ],
+                   "white_star":  [
+                                      "relics\\white_star.png"
+                                  ],
+                   "wing_charm":  [
+                                      "relics\\wing_charm.png"
+                                  ],
+                   "wongo_customer_appreciation_badge":  [
+                                                             "relics\\wongo_customer_appreciation_badge.png"
+                                                         ],
+                   "wongos_mystery_ticket":  [
+                                                 "relics\\wongos_mystery_ticket.png"
+                                             ],
+                   "yummy_cookie_defect":  [
+                                               "relics\\yummy_cookie_defect.png"
+                                           ],
+                   "yummy_cookie_ironclad":  [
+                                                 "relics\\yummy_cookie_ironclad.png"
+                                             ],
+                   "yummy_cookie_necro":  [
+                                              "relics\\yummy_cookie_necro.png"
+                                          ],
+                   "yummy_cookie_regent":  [
+                                               "relics\\yummy_cookie_regent.png"
+                                           ],
+                   "yummy_cookie_silent":  [
+                                               "relics\\yummy_cookie_silent.png"
+                                           ]
+               }
+}
