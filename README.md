@@ -1,7 +1,7 @@
 # Pablo's STS 2 Stats
 
 <p align="center">
-	<img src="queen_boss.png" alt="Pablo's STS 2 Stats icon" width="96">
+	<img src="website_images/queen_boss.png" alt="Pablo's STS 2 Stats icon" width="96">
 </p>
 
 <p align="center">
@@ -53,6 +53,9 @@ This is a plain static site. There is no build step. Feel free to clone this and
 | `card_portraits/` | Card images |
 | `relics/` | Relic images |
 | `boss/` | Boss images |
+| `potions/` | Potion images used by the slosher tab |
+| `sounds/` | MP3 files used for background music and UI sound effects |
+| `website_images/` | UI artwork including the title icon, merchant hand previews, and link icons |
 | `showcase_screenshots/` | README screenshots |
 
 

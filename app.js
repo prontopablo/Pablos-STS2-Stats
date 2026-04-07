@@ -7,10 +7,89 @@ const ASSET_MANIFEST_PATH = "assets.manifest.json";
 const BOSS_MANIFEST_PATH = "boss.manifest.json";
 const MONSTER_MANIFEST_PATH = "monsters.manifest.json";
 const MERCHANT_ROOM_PATH = "localization/eng/merchant_room.json";
+const SOUNDS_PATH = "sounds/";
 const STATUS_TOAST_DURATION_MS = 2600;
 const STATUS_TOAST_FADE_MS = 180;
 const MERCHANT_DIALOG_DURATION_MS = 1900;
 const MERCHANT_DIALOG_FADE_MS = 180;
+const POTION_SLOSH_COOLDOWN_MS = 45;
+const SOUND_BUTTON_LABEL_OFF = "Sound Off";
+const SOUND_BUTTON_LABEL_ON = "Sound On";
+const MUSIC_BUTTON_LABEL_OFF = "Music Off";
+const MUSIC_BUTTON_LABEL_ON = "Music On";
+const SOUND_FILE_NAMES = {
+  merchantTheme: "merchant_theme.mp3",
+  merchantTalk: ["'merchant'_talk_1.mp3", "'merchant'_talk_2.mp3"],
+  potionSlosh: ["potion_slosh_1.mp3", "potion_slosh_2.mp3", "potion_slosh_3.mp3"],
+  victory: "victory.mp3",
+  megacritIntro: "megacrit_intro.mp3",
+  sleepJingle: "sleep_jingle.mp3",
+};
+const POTION_IMAGE_FILE_NAMES = [
+  "ashwater.png",
+  "attack_potion.png",
+  "beetle_juice.png",
+  "blessing_of_the_forge.png",
+  "block_potion.png",
+  "blood_potion.png",
+  "bone_brew.png",
+  "bottled_potential.png",
+  "clarity.png",
+  "colorless_potion.png",
+  "cosmic_concoction.png",
+  "cunning_potion.png",
+  "cure_all.png",
+  "dexterity_potion.png",
+  "distilled_chaos.png",
+  "droplet_of_precognition.png",
+  "duplicator.png",
+  "energy_potion.png",
+  "entropic_brew.png",
+  "essence_of_darkness.png",
+  "explosive_ampoule.png",
+  "fairy_in_a_bottle.png",
+  "fire_potion.png",
+  "flex_potion.png",
+  "focus_potion.png",
+  "fortifier.png",
+  "foul_potion.png",
+  "fruit_juice.png",
+  "fysh_oil.png",
+  "gamblers_brew.png",
+  "ghost_in_a_jar.png",
+  "gigantification_potion.png",
+  "glowwater_potion.png",
+  "heart_of_iron.png",
+  "kings_courage.png",
+  "liquid_bronze.png",
+  "liquid_memories.png",
+  "lucky_tonic.png",
+  "mazaleths_gift.png",
+  "orobic_acid.png",
+  "poison_potion.png",
+  "potion_of_binding.png",
+  "potion_of_capacity.png",
+  "potion_of_doom.png",
+  "potion_shaped_rock.png",
+  "pot_of_ghouls.png",
+  "powdered_demise.png",
+  "power_potion.png",
+  "radiant_tincture.png",
+  "regen_potion.png",
+  "shackling_potion.png",
+  "ship_in_a_bottle.png",
+  "skill_potion.png",
+  "snecko_oil.png",
+  "soldiers_stew.png",
+  "speed_potion.png",
+  "stable_serum.png",
+  "star_potion.png",
+  "strength_potion.png",
+  "swift_potion.png",
+  "touch_of_insanity.png",
+  "vulnerable_potion.png",
+  "weak_potion.png",
+];
 const MERCHANT_IDLE_PROMPT = "Click the hand to let the merchant intrude.";
 const MERCHANT_ACTIVE_PROMPT = "Click this box to put the hand back.";
 const DEFAULT_MERCHANT_LINES = [
@@ -52,6 +131,13 @@ const DECK_SHAPING_METRICS = [
   { key: "upgraded", label: "Upgraded" },
   { key: "enchanted", label: "Enchanted" },
 ];
+const ROUTE_COMPOSITION_METRICS = [
+  { key: "monster", label: "Monsters" },
+  { key: "elite", label: "Elites" },
+  { key: "event", label: "Events" },
+  { key: "shop", label: "Shops" },
+  { key: "rest", label: "Rests" },
+];
 const CHART_COLORS = {
   reachLine: "#48d1c6",
   reachArea: "rgba(72, 209, 198, 0.18)",
@@ -62,6 +148,9 @@ const CHART_COLORS = {
   monster: "#48d1c6",
   elite: "#ff9f68",
   boss: "#ff7c78",
+  event: "#7f8cff",
+  shop: "#ffd166",
+  rest: "#8ddf8a",
 };
 
 const state = {
@@ -70,12 +159,16 @@ const state = {
   currentResult: null,
   currentMerchantLine: "",
   merchantHandActive: false,
+  soundEffectsEnabled: false,
+  musicEnabled: false,
+  potionDisplayImages: [],
   sorts: {
     cards: { key: "winRatePct", direction: "desc" },
     relics: { key: "winRatePct", direction: "desc" },
     deaths: { key: "losses", direction: "desc" },
   },
   tableDisplays: {
+    floors: createTableDisplayState(),
     cards: createTableDisplayState(),
     relics: createTableDisplayState(),
     deaths: createTableDisplayState(),
@@ -85,6 +178,9 @@ const state = {
 let copyPathResetTimer = null;
 let statusToastResetTimer = null;
 let merchantDialogResetTimer = null;
+let merchantDialogHideTimer = null;
+let merchantHandReactionResetTimer = null;
+const potionSlotSloshTimes = new Map();
 let hoverTooltipRequestId = 0;
 
 const CHARACTER_PREFIX = "CHARACTER.";
@@ -186,6 +282,11 @@ const dom = {
   merchantAside: document.getElementById("merchantAside"),
   merchantNoteHint: document.getElementById("merchantNoteHint"),
   merchantRefreshButton: document.getElementById("merchantRefreshButton"),
+  soundToggleButton: document.getElementById("soundToggleButton"),
+  musicToggleButton: document.getElementById("musicToggleButton"),
+  potionSlosherButton: document.getElementById("potionSlosherButton"),
+  potionSlosherSlots: Array.from(document.querySelectorAll("[data-potion-slot]")),
+  steamLink: document.getElementById("steamLink"),
   merchantTopDialog: document.getElementById("merchantTopDialog"),
   merchantTopDialogText: document.getElementById("merchantTopDialogText"),
   merchantFloatingHand: document.getElementById("merchantFloatingHand"),
@@ -196,9 +297,12 @@ const dom = {
   cardOfferScreensValue: document.getElementById("cardOfferScreensValue"),
   relicOfferScreensValue: document.getElementById("relicOfferScreensValue"),
   floorReachChart: document.getElementById("floorReachChart"),
+  toggleFloorReachButton: document.getElementById("toggleFloorReachButton"),
   deathCauseChart: document.getElementById("deathCauseChart"),
+  deathsPanelBody: document.getElementById("deathsPanelBody"),
   hpTrajectoryChart: document.getElementById("hpTrajectoryChart"),
   encounterEfficiencyChart: document.getElementById("encounterEfficiencyChart"),
+  routeCompositionChart: document.getElementById("routeCompositionChart"),
   deckShapingChart: document.getElementById("deckShapingChart"),
   cardPickScatterChart: document.getElementById("cardPickScatterChart"),
   relicPickScatterChart: document.getElementById("relicPickScatterChart"),
@@ -226,6 +330,11 @@ const dom = {
   hoverTooltip: document.getElementById("hoverTooltip"),
 };
 
+const audioState = {
+  merchantTheme: null,
+  activeEffects: new Set(),
+};
+
 async function init() {
   await loadDisplayMetadata();
   bindUploadInputs();
@@ -235,6 +344,9 @@ async function init() {
   bindHelpTooltips();
   bindPointerEffects();
   bindMerchantControls();
+  state.potionDisplayImages = pickRandomItems(POTION_IMAGE_FILE_NAMES, 3);
+  renderPotionSlosherImages();
+  updateAudioUI();
   resetCharacterOptions([]);
   resetPartySizeOptions([]);
   state.currentMerchantLine = pickRandomMerchantLine();
@@ -340,6 +452,193 @@ function bindControls() {
   if (dom.copyPathButton) {
     dom.copyPathButton.addEventListener("click", handleCopyPathClick);
   }
+  if (dom.soundToggleButton) {
+    dom.soundToggleButton.addEventListener("click", toggleSoundEffectsEnabled);
+  }
+  if (dom.musicToggleButton) {
+    dom.musicToggleButton.addEventListener("click", toggleMusicEnabled);
+  }
+  if (dom.potionSlosherSlots.length > 0) {
+    dom.potionSlosherSlots.forEach((slot) => {
+      slot.addEventListener("mouseenter", handlePotionSlosherHover);
+      slot.addEventListener("focus", handlePotionSlosherHover);
+    });
+  }
+  if (dom.steamLink) {
+    dom.steamLink.addEventListener("click", handleSteamLinkClick);
+  }
+}
+
+function toggleSoundEffectsEnabled() {
+  state.soundEffectsEnabled = !state.soundEffectsEnabled;
+  updateAudioUI();
+
+  if (state.soundEffectsEnabled) {
+    return;
+  }
+
+  stopEffectSounds();
+}
+
+function toggleMusicEnabled() {
+  state.musicEnabled = !state.musicEnabled;
+  updateAudioUI();
+
+  if (state.musicEnabled) {
+    void ensureMerchantThemePlaying();
+    return;
+  }
+
+  stopMerchantTheme();
+}
+
+function updateAudioUI() {
+  if (dom.soundToggleButton) {
+    dom.soundToggleButton.textContent = state.soundEffectsEnabled ? SOUND_BUTTON_LABEL_ON : SOUND_BUTTON_LABEL_OFF;
+    dom.soundToggleButton.setAttribute("aria-pressed", String(state.soundEffectsEnabled));
+    dom.soundToggleButton.setAttribute(
+      "aria-label",
+      state.soundEffectsEnabled ? "Disable site sound effects" : "Enable site sound effects",
+    );
+  }
+
+  if (dom.musicToggleButton) {
+    dom.musicToggleButton.textContent = state.musicEnabled ? MUSIC_BUTTON_LABEL_ON : MUSIC_BUTTON_LABEL_OFF;
+    dom.musicToggleButton.setAttribute("aria-pressed", String(state.musicEnabled));
+    dom.musicToggleButton.setAttribute(
+      "aria-label",
+      state.musicEnabled ? "Disable merchant theme music" : "Enable merchant theme music",
+    );
+  }
+}
+
+function createAudio(fileName, { loop = false, volume = 1 } = {}) {
+  const audio = new Audio(`${SOUNDS_PATH}${fileName}`);
+  audio.preload = "auto";
+  audio.loop = loop;
+  audio.volume = volume;
+  return audio;
+}
+
+async function ensureMerchantThemePlaying() {
+  if (!state.musicEnabled) {
+    return;
+  }
+
+  if (!audioState.merchantTheme) {
+    audioState.merchantTheme = createAudio(SOUND_FILE_NAMES.merchantTheme, { loop: true, volume: 0.10 });
+  }
+
+  const audio = audioState.merchantTheme;
+  if (!audio.paused) {
+    return;
+  }
+
+  try {
+    audio.currentTime = 0;
+    await audio.play();
+  } catch {
+    state.musicEnabled = false;
+    updateAudioUI();
+  }
+}
+
+function stopMerchantTheme() {
+  if (audioState.merchantTheme) {
+    audioState.merchantTheme.pause();
+    audioState.merchantTheme.currentTime = 0;
+  }
+}
+
+function stopEffectSounds() {
+  for (const effectAudio of audioState.activeEffects) {
+    effectAudio.pause();
+    effectAudio.currentTime = 0;
+  }
+
+  audioState.activeEffects.clear();
+}
+
+function playEffectSound(fileName, volume = 0.9) {
+  if (!state.soundEffectsEnabled) {
+    return;
+  }
+
+  const effectAudio = createAudio(fileName, { volume });
+  audioState.activeEffects.add(effectAudio);
+
+  const cleanup = () => {
+    audioState.activeEffects.delete(effectAudio);
+    effectAudio.removeEventListener("ended", cleanup);
+    effectAudio.removeEventListener("error", cleanup);
+  };
+
+  effectAudio.addEventListener("ended", cleanup);
+  effectAudio.addEventListener("error", cleanup);
+  void effectAudio.play().catch(cleanup);
+}
+
+function handleSteamLinkClick() {
+  playEffectSound(SOUND_FILE_NAMES.megacritIntro, 0.8);
+}
+
+function playRandomMerchantTalkSound() {
+  const clips = SOUND_FILE_NAMES.merchantTalk;
+  if (!Array.isArray(clips) || clips.length === 0) {
+    return;
+  }
+
+  const clip = clips[Math.floor(Math.random() * clips.length)] || clips[0];
+  playEffectSound(clip, 0.9);
+}
+
+function handlePotionSlosherHover(event) {
+  const slotKey = event.currentTarget?.dataset?.potionSlot || "shared";
+  const now = performance.now();
+  const lastPlayedAt = potionSlotSloshTimes.get(slotKey) || 0;
+  if (now - lastPlayedAt < POTION_SLOSH_COOLDOWN_MS) {
+    return;
+  }
+
+  potionSlotSloshTimes.set(slotKey, now);
+  playRandomPotionSloshSound();
+}
+
+function playRandomPotionSloshSound() {
+  const clips = SOUND_FILE_NAMES.potionSlosh;
+  if (!Array.isArray(clips) || clips.length === 0) {
+    return;
+  }
+
+  const clip = clips[Math.floor(Math.random() * clips.length)] || clips[0];
+  playEffectSound(clip, 0.82);
+}
+
+function renderPotionSlosherImages() {
+  dom.potionSlosherSlots.forEach((slot, index) => {
+    const fileName = state.potionDisplayImages[index] || "";
+    const image = slot.querySelector(".potion-slosher-image");
+    if (!image) {
+      return;
+    }
+
+    if (!fileName) {
+      image.removeAttribute("src");
+      return;
+    }
+
+    image.src = `potions/${fileName}`;
+  });
+}
+
+function pickRandomItems(items, count) {
+  const pool = [...items];
+  for (let index = pool.length - 1; index > 0; index -= 1) {
+    const swapIndex = Math.floor(Math.random() * (index + 1));
+    [pool[index], pool[swapIndex]] = [pool[swapIndex], pool[index]];
+  }
+
+  return pool.slice(0, count);
 }
 
 function bindHelpTooltips() {
@@ -410,6 +709,8 @@ function deactivateMerchantHand() {
 }
 
 function updateMerchantUI() {
+  document.body.classList.toggle("is-merchant-hand-active", state.merchantHandActive);
+
   if (dom.merchantAside) {
     dom.merchantAside.classList.toggle("is-hand-active", state.merchantHandActive);
   }
@@ -481,7 +782,24 @@ function handleMerchantDocumentClick(event) {
     return;
   }
 
+  triggerMerchantHandReaction();
+  playRandomMerchantTalkSound();
   showMerchantDialog(pickRandomMerchantLine(state.currentMerchantLine));
+}
+
+function triggerMerchantHandReaction() {
+  if (!dom.merchantFloatingHand || dom.merchantFloatingHand.hidden) {
+    return;
+  }
+
+  clearTimeout(merchantHandReactionResetTimer);
+  dom.merchantFloatingHand.classList.remove("is-reacting");
+  void dom.merchantFloatingHand.offsetWidth;
+  dom.merchantFloatingHand.classList.add("is-reacting");
+
+  merchantHandReactionResetTimer = window.setTimeout(() => {
+    dom.merchantFloatingHand?.classList.remove("is-reacting");
+  }, 220);
 }
 
 function showMerchantDialog(message) {
@@ -490,16 +808,35 @@ function showMerchantDialog(message) {
   }
 
   clearTimeout(merchantDialogResetTimer);
+  clearTimeout(merchantDialogHideTimer);
   state.currentMerchantLine = message;
   dom.merchantTopDialogText.textContent = message;
   dom.merchantTopDialog.hidden = false;
-  window.requestAnimationFrame(() => {
-    dom.merchantTopDialog?.classList.add("is-visible");
-  });
+  setMerchantDialogPosition();
+  dom.merchantTopDialog.classList.remove("is-hiding", "is-visible");
+  void dom.merchantTopDialog.offsetWidth;
+  dom.merchantTopDialog.classList.add("is-visible");
 
   merchantDialogResetTimer = window.setTimeout(() => {
     hideMerchantDialog();
   }, MERCHANT_DIALOG_DURATION_MS);
+}
+
+function setMerchantDialogPosition() {
+  if (!dom.merchantTopDialog) {
+    return;
+  }
+
+  const viewportWidth = Math.max(window.innerWidth || 0, 320);
+  const baseShiftLimit = Math.min(Math.max(viewportWidth * 0.09, 18), 360);
+  const dialogWidth = Math.max(dom.merchantTopDialog.offsetWidth || 0, 220);
+  const safeShiftLimit = Math.max((viewportWidth - dialogWidth) * 0.5 - 16, 0);
+  const shiftLimit = Math.min(baseShiftLimit * 2, safeShiftLimit || baseShiftLimit * 2);
+  const shift = (Math.random() * 2 - 1) * shiftLimit;
+  const tailLeft = clamp(50 - (shift / Math.max(shiftLimit, 1)) * 10 + (Math.random() * 12 - 6), 28, 72);
+
+  dom.merchantTopDialog.style.setProperty("--merchant-dialog-shift", `${shift.toFixed(1)}px`);
+  dom.merchantTopDialog.style.setProperty("--merchant-dialog-tail-left", `${tailLeft.toFixed(1)}%`);
 }
 
 function clamp(value, min, max) {
@@ -512,9 +849,10 @@ function hideMerchantDialog(immediate = false) {
   }
 
   clearTimeout(merchantDialogResetTimer);
-  dom.merchantTopDialog.classList.remove("is-visible");
+  clearTimeout(merchantDialogHideTimer);
 
   if (immediate) {
+    dom.merchantTopDialog.classList.remove("is-visible", "is-hiding");
     dom.merchantTopDialog.hidden = true;
     if (dom.merchantTopDialogText) {
       dom.merchantTopDialogText.textContent = "";
@@ -522,11 +860,15 @@ function hideMerchantDialog(immediate = false) {
     return;
   }
 
-  merchantDialogResetTimer = window.setTimeout(() => {
+  dom.merchantTopDialog.classList.remove("is-visible");
+  dom.merchantTopDialog.classList.add("is-hiding");
+
+  merchantDialogHideTimer = window.setTimeout(() => {
     if (!dom.merchantTopDialog) {
       return;
     }
 
+    dom.merchantTopDialog.classList.remove("is-hiding");
     dom.merchantTopDialog.hidden = true;
     if (dom.merchantTopDialogText) {
       dom.merchantTopDialogText.textContent = "";
@@ -659,6 +1001,7 @@ function bindSorting() {
 }
 
 function bindTableDisplayControls() {
+  bindTableDisplayControl("floors", dom.toggleFloorReachButton, null);
   bindTableDisplayControl("cards", dom.toggleCardsTableButton, dom.cardsShowMoreButton);
   bindTableDisplayControl("relics", dom.toggleRelicsTableButton, dom.relicsShowMoreButton);
   bindTableDisplayControl("deaths", dom.toggleDeathsTableButton, dom.deathsShowMoreButton);
@@ -724,6 +1067,7 @@ async function handleSelectedFiles(fileList) {
   if (parsedRuns.length > 0) {
     showUploadFeedback(parsedRuns.length, failures.length);
     showStatusToast(`Loaded ${parsedRuns.length} run file${parsedRuns.length === 1 ? "" : "s"}.`);
+    playEffectSound(SOUND_FILE_NAMES.victory, 0.82);
     scrollToSummary();
   } else {
     hideUploadFeedback();
@@ -732,6 +1076,7 @@ async function handleSelectedFiles(fileList) {
 }
 
 function clearData() {
+  playEffectSound(SOUND_FILE_NAMES.sleepJingle, 0.82);
   state.parsedRuns = [];
   state.failures = [];
   state.currentResult = null;
@@ -905,17 +1250,17 @@ function recompute() {
   state.currentResult = result;
   renderSummary(result);
   renderFailures();
-  renderFloorReachChart(result.floorReach);
-  renderDeathCauseChart(result.deathCauses);
+  renderActiveTable("floors");
+  renderActiveTable("deaths");
   renderHpTrajectoryChart(result.hpTrajectory);
   renderEncounterEfficiencyChart(result.encounterEfficiency);
+  renderRouteCompositionChart(result.routeComposition);
   renderDeckShapingChart(result.deckShaping);
   renderDamageSpikeReport(result.damageSpikes);
   renderPickRateScatter(dom.cardPickScatterChart, result.cardPickScatter, "card");
   renderPickRateScatter(dom.relicPickScatterChart, result.relicPickScatter, "relic");
-  renderTable("deaths", result.deathCauses);
-  renderTable("cards", result.cards);
-  renderTable("relics", result.relics);
+  renderActiveTable("cards");
+  renderActiveTable("relics");
 }
 
 function analyzeRuns(parsedRuns, options) {
@@ -929,6 +1274,7 @@ function analyzeRuns(parsedRuns, options) {
   const floorReachCounts = [];
   const hpTrajectoryStats = createHpTrajectoryAccumulator();
   const deckShapingStats = createDeckShapingAccumulator();
+  const routeCompositionStats = createRouteCompositionAccumulator();
   const failures = [...state.failures];
 
   let totalFiles = parsedRuns.length + state.failures.length;
@@ -989,6 +1335,8 @@ function analyzeRuns(parsedRuns, options) {
       deckShapingStats,
     );
 
+    recordRouteComposition(routeCompositionStats, data, won);
+
     const offerTotals = processRewardOffers(data, selectedPlayerIds, won, cardOfferStats, relicOfferStats);
     cardOfferScreens += offerTotals.cardScreens;
     relicOfferScreens += offerTotals.relicScreens;
@@ -1022,6 +1370,7 @@ function analyzeRuns(parsedRuns, options) {
     hpTrajectory: finalizeHpTrajectoryRows(hpTrajectoryStats),
     encounterEfficiency: finalizeEncounterEfficiencyRows(encounterEfficiencyStats, options.minSamples),
     deckShaping: finalizeDeckShapingRows(deckShapingStats),
+    routeComposition: finalizeRouteCompositionRows(routeCompositionStats),
     cardPickScatter: finalizePickScatterRows(mergedCards),
     relicPickScatter: finalizePickScatterRows(mergedRelics),
     parseFailures: failures,
@@ -1227,6 +1576,20 @@ function finalizeDeckShapingRows(stats) {
   }));
 }
 
+function finalizeRouteCompositionRows(stats) {
+  const winTotal = ROUTE_COMPOSITION_METRICS.reduce((total, metric) => total + (stats.wins[metric.key] || 0), 0);
+  const lossTotal = ROUTE_COMPOSITION_METRICS.reduce((total, metric) => total + (stats.losses[metric.key] || 0), 0);
+
+  return ROUTE_COMPOSITION_METRICS.map((metric) => ({
+    key: metric.key,
+    label: metric.label,
+    winAverage: winTotal === 0 ? 0 : (stats.wins[metric.key] / winTotal) * 100,
+    lossAverage: lossTotal === 0 ? 0 : (stats.losses[metric.key] / lossTotal) * 100,
+    winSamples: stats.wins.samples,
+    lossSamples: stats.losses.samples,
+  }));
+}
+
 function finalizePickScatterRows(rows) {
   const points = [];
 
@@ -1377,6 +1740,13 @@ function createDeckShapingAccumulator() {
   };
 }
 
+function createRouteCompositionAccumulator() {
+  return {
+    wins: createRouteCompositionBucket(),
+    losses: createRouteCompositionBucket(),
+  };
+}
+
 function createDeckOutcomeBucket() {
   return {
     samples: 0,
@@ -1385,6 +1755,17 @@ function createDeckOutcomeBucket() {
     transformed: 0,
     upgraded: 0,
     enchanted: 0,
+  };
+}
+
+function createRouteCompositionBucket() {
+  return {
+    samples: 0,
+    monster: 0,
+    elite: 0,
+    event: 0,
+    shop: 0,
+    rest: 0,
   };
 }
 
@@ -1482,6 +1863,47 @@ function recordDeckShapingTotals(stats, won, deckSample) {
   bucket.samples += 1;
   for (const metric of DECK_SHAPING_METRICS) {
     bucket[metric.key] += deckSample[metric.key] || 0;
+  }
+}
+
+function recordRouteComposition(stats, data, won) {
+  const bucket = won ? stats.wins : stats.losses;
+  const runCounts = createRouteCompositionBucket();
+  const acts = Array.isArray(data.map_point_history) ? data.map_point_history : [];
+
+  for (const act of acts) {
+    for (const point of act || []) {
+      const routeType = getRouteCompositionType(point);
+      if (!routeType) {
+        continue;
+      }
+      runCounts[routeType] += 1;
+    }
+  }
+
+  bucket.samples += 1;
+  for (const metric of ROUTE_COMPOSITION_METRICS) {
+    bucket[metric.key] += runCounts[metric.key] || 0;
+  }
+}
+
+function getRouteCompositionType(point) {
+  const room = getPrimaryRoom(point);
+  const roomType = String(room?.room_type || point?.map_point_type || "").trim().toLowerCase();
+
+  switch (roomType) {
+    case "monster":
+      return "monster";
+    case "elite":
+      return "elite";
+    case "event":
+      return "event";
+    case "shop":
+      return "shop";
+    case "rest_site":
+      return "rest";
+    default:
+      return null;
   }
 }
 
@@ -1800,6 +2222,10 @@ function renderFloorReachChart(rows) {
     yTickValues: [0, 25, 50, 75, 100],
     xLabelFormatter: (value) => String(value),
     yLabelFormatter: (value) => `${value}%`,
+    axisLabels: {
+      x: "Floor reached",
+      y: "Runs reaching floor or higher (%)",
+    },
     series: [
       {
         name: "Runs reaching floor",
@@ -1813,6 +2239,8 @@ function renderFloorReachChart(rows) {
       },
     ],
   });
+
+  updateTableDisplay("floors", rows.length, rows.length);
 }
 
 function shouldShowFloorLabel(floor, lastFloor) {
@@ -1833,14 +2261,20 @@ function renderDeathCauseChart(rows) {
 
   resetChartContainer(dom.deathCauseChart);
 
-  if (rows.length === 0) {
+  const sort = state.sorts.deaths;
+  const sortedRows = [...rows].sort((left, right) => compareRows(left, right, sort));
+  const displayState = state.tableDisplays.deaths;
+  const visibleRows = sortedRows.slice(0, displayState.visibleRows);
+
+  updateTableDisplay("deaths", sortedRows.length, visibleRows.length);
+
+  if (sortedRows.length === 0) {
     dom.deathCauseChart.classList.add("is-empty");
     dom.deathCauseChart.append(createEmptyState("No loss causes yet for the current filters."));
     return;
   }
 
-  const sortedRows = [...rows].sort((left, right) => right.losses - left.losses).slice(0, 10);
-  for (const row of sortedRows) {
+  for (const row of visibleRows) {
     const rowElement = document.createElement("div");
     rowElement.className = "death-bar-row";
 
@@ -1873,7 +2307,7 @@ function renderHpTrajectoryChart(rows) {
 
   renderLineChart(dom.hpTrajectoryChart, {
     emptyMessage: "Not enough HP history yet for the current filters.",
-    minWidth: Math.max(760, rows.length * 18),
+    minWidth: Math.max(660, rows.length * 13),
     xMax: rows[rows.length - 1]?.floor || 1,
     yMin: 0,
     yMax: 100,
@@ -1881,6 +2315,10 @@ function renderHpTrajectoryChart(rows) {
     yTickValues: [0, 25, 50, 75, 100],
     xLabelFormatter: (value) => String(value),
     yLabelFormatter: (value) => `${value}%`,
+    axisLabels: {
+      x: "Floor",
+      y: "Average current HP (%)",
+    },
     legend: [
       { label: "Wins", color: CHART_COLORS.wins },
       { label: "Losses", color: CHART_COLORS.losses },
@@ -1929,6 +2367,10 @@ function renderEncounterEfficiencyChart(rows) {
     yTickValues: createLinearTicks(0, Math.max(8, ...sortedRows.map((row) => Math.ceil(row.avgDamage))), 5),
     xLabelFormatter: (value) => String(value),
     yLabelFormatter: (value) => String(value),
+    axisLabels: {
+      x: "Average turns taken",
+      y: "Average HP lost",
+    },
     legend: [
       { label: "Monster", color: CHART_COLORS.monster },
       { label: "Elite", color: CHART_COLORS.elite },
@@ -1942,6 +2384,143 @@ function renderEncounterEfficiencyChart(rows) {
       tooltip: `${row.label}\n${row.type}\n${row.samples} samples\nAverage turns ${formatFixed(row.avgTurns, 2)}\nAverage damage ${formatFixed(row.avgDamage, 2)}\nWin rate ${formatPercent(row.winRatePct)}`,
     })),
   });
+}
+
+function renderRouteCompositionChart(rows) {
+  if (!dom.routeCompositionChart) {
+    return;
+  }
+
+  resetChartContainer(dom.routeCompositionChart);
+  if (rows.length === 0 || rows.every((row) => row.winSamples === 0 && row.lossSamples === 0)) {
+    dom.routeCompositionChart.classList.add("is-empty");
+    dom.routeCompositionChart.append(createEmptyState("No route composition data yet for the current filters."));
+    return;
+  }
+
+  const layout = document.createElement("div");
+  layout.className = "route-pie-layout";
+  layout.append(
+    createRouteCompositionPieCard("Wins", rows, "winAverage", rows[0]?.winSamples || 0, "win"),
+    createRouteCompositionPieCard("Losses", rows, "lossAverage", rows[0]?.lossSamples || 0, "loss"),
+  );
+  dom.routeCompositionChart.append(layout);
+}
+
+function createRouteCompositionPieCard(title, rows, valueKey, sampleCount, outcomeTone) {
+  const card = document.createElement("section");
+  card.className = `route-pie-card route-pie-card--${outcomeTone}`;
+
+  const heading = document.createElement("div");
+  heading.className = "route-pie-heading";
+
+  const titleNode = document.createElement("h3");
+  titleNode.className = "route-pie-title";
+  titleNode.textContent = title;
+
+  const meta = document.createElement("span");
+  meta.className = "route-pie-meta";
+  meta.textContent = `${sampleCount} runs`;
+
+  heading.append(titleNode, meta);
+
+  const body = document.createElement("div");
+  body.className = "route-pie-body";
+
+  const donut = document.createElement("div");
+  donut.className = "route-donut";
+  donut.style.background = buildRouteCompositionGradient(rows, valueKey);
+
+  const center = document.createElement("div");
+  center.className = "route-donut-center";
+
+  const centerTitle = document.createElement("span");
+  centerTitle.className = "route-donut-title";
+  centerTitle.textContent = title;
+
+  const centerValue = document.createElement("span");
+  centerValue.className = "route-donut-value";
+  centerValue.textContent = `${sampleCount}`;
+
+  center.append(centerTitle, centerValue);
+  donut.append(center);
+
+  const legend = document.createElement("div");
+  legend.className = "route-pie-legend";
+
+  for (const row of rows) {
+    const percent = row[valueKey] || 0;
+    const legendRow = document.createElement("div");
+    legendRow.className = "route-pie-legend-row";
+
+    const legendLabel = document.createElement("div");
+    legendLabel.className = "route-pie-legend-label";
+
+    const swatch = document.createElement("span");
+    swatch.className = "route-pie-swatch";
+    swatch.style.background = getRouteCompositionColor(row.key);
+
+    const labelText = document.createElement("span");
+    labelText.textContent = row.label;
+
+    legendLabel.append(swatch, labelText);
+
+    const valueText = document.createElement("span");
+    valueText.className = "route-pie-legend-value";
+    valueText.textContent = formatPercent(percent);
+
+    legendRow.append(legendLabel, valueText);
+    legend.append(legendRow);
+  }
+
+  body.append(donut, legend);
+  card.append(heading, body);
+  return card;
+}
+
+function buildRouteCompositionGradient(rows, valueKey) {
+  let progress = 0;
+  const stops = [];
+
+  for (const row of rows) {
+    const value = Math.max(0, Number(row[valueKey]) || 0);
+    if (value <= 0) {
+      continue;
+    }
+
+    const start = progress;
+    const end = Math.min(100, progress + value);
+    const color = getRouteCompositionColor(row.key);
+    stops.push(`${color} ${start.toFixed(2)}% ${end.toFixed(2)}%`);
+    progress = end;
+  }
+
+  if (stops.length === 0) {
+    return "conic-gradient(rgba(255, 255, 255, 0.06) 0% 100%)";
+  }
+
+  if (progress < 100) {
+    stops.push(`rgba(255, 255, 255, 0.06) ${progress.toFixed(2)}% 100%`);
+  }
+
+  return `conic-gradient(${stops.join(", ")})`;
+}
+
+function getRouteCompositionColor(routeKey) {
+  switch (routeKey) {
+    case "monster":
+      return CHART_COLORS.monster;
+    case "elite":
+      return CHART_COLORS.elite;
+    case "event":
+      return CHART_COLORS.event;
+    case "shop":
+      return CHART_COLORS.shop;
+    case "rest":
+      return CHART_COLORS.rest;
+    default:
+      return "rgba(255, 255, 255, 0.2)";
+  }
 }
 
 function renderDeckShapingChart(rows) {
@@ -2035,6 +2614,10 @@ function renderPickRateScatter(container, points, itemType) {
     yTickValues: createSymmetricTicks(maxAbsDelta),
     xLabelFormatter: (value) => `${value}%`,
     yLabelFormatter: (value) => `${value}%`,
+    axisLabels: {
+      x: "Pick rate when offered (%)",
+      y: "Picked win rate minus skipped win rate (%)",
+    },
     zeroLineY: 0,
     points: sortedPoints.map((point) => ({
       x: point.pickRatePct,
@@ -2067,7 +2650,7 @@ function createReportCell(value, className = "") {
   return cell;
 }
 
-function createCompareTrackLine(label, value, maxValue, fillClassName) {
+function createCompareTrackLine(label, value, maxValue, fillClassName, valueFormatter = (numericValue) => formatFixed(numericValue, 2)) {
   const wrapper = document.createElement("div");
   wrapper.className = "compare-track-line";
 
@@ -2085,7 +2668,7 @@ function createCompareTrackLine(label, value, maxValue, fillClassName) {
 
   const text = document.createElement("span");
   text.className = "compare-value";
-  text.textContent = formatFixed(value, 2);
+  text.textContent = valueFormatter(value);
 
   wrapper.append(name, track, text);
   return wrapper;
@@ -2161,6 +2744,7 @@ function updateTableDisplay(tableName, totalRows, visibleRows) {
   const toggleButton = getTableToggleButton(tableName);
   const showMoreButton = getTableShowMoreButton(tableName);
   const isCollapsed = displayState.collapsed && totalRows > 0;
+  const itemLabel = tableName === "deaths" ? "causes" : "rows";
 
   if (wrap) {
     wrap.hidden = isCollapsed;
@@ -2179,8 +2763,8 @@ function updateTableDisplay(tableName, totalRows, visibleRows) {
     countLabel.textContent = totalRows === 0
       ? ""
       : visibleRows >= totalRows
-        ? `Showing all ${totalRows} rows`
-        : `Showing ${visibleRows} of ${totalRows} rows`;
+        ? `Showing all ${totalRows} ${itemLabel}`
+        : `Showing ${visibleRows} of ${totalRows} ${itemLabel}`;
   }
 
   if (showMoreButton) {
@@ -2198,10 +2782,12 @@ function updateTableDisplay(tableName, totalRows, visibleRows) {
 
 function getTableWrap(tableName) {
   switch (tableName) {
+    case "floors":
+      return dom.floorReachChart;
     case "cards":
       return dom.cardsTableWrap;
     case "deaths":
-      return dom.deathsTableWrap;
+      return dom.deathsPanelBody;
     case "relics":
       return dom.relicsTableWrap;
     default:
@@ -2211,6 +2797,8 @@ function getTableWrap(tableName) {
 
 function getTableFooter(tableName) {
   switch (tableName) {
+    case "floors":
+      return null;
     case "cards":
       return dom.cardsTableFooter;
     case "deaths":
@@ -2224,6 +2812,8 @@ function getTableFooter(tableName) {
 
 function getTableCountLabel(tableName) {
   switch (tableName) {
+    case "floors":
+      return null;
     case "cards":
       return dom.cardsTableCount;
     case "deaths":
@@ -2237,6 +2827,8 @@ function getTableCountLabel(tableName) {
 
 function getTableToggleButton(tableName) {
   switch (tableName) {
+    case "floors":
+      return dom.toggleFloorReachButton;
     case "cards":
       return dom.toggleCardsTableButton;
     case "deaths":
@@ -2250,6 +2842,8 @@ function getTableToggleButton(tableName) {
 
 function getTableShowMoreButton(tableName) {
   switch (tableName) {
+    case "floors":
+      return null;
     case "cards":
       return dom.cardsShowMoreButton;
     case "deaths":
@@ -2288,11 +2882,25 @@ function renderActiveTable(tableName) {
     return;
   }
 
-  renderTable(tableName, getRowsForTable(tableName, state.currentResult));
+  const rows = getRowsForTable(tableName, state.currentResult);
+
+  if (tableName === "floors") {
+    renderFloorReachChart(rows);
+    return;
+  }
+
+  if (tableName === "deaths") {
+    renderDeathCauseChart(rows);
+    return;
+  }
+
+  renderTable(tableName, rows);
 }
 
 function getRowsForTable(tableName, result) {
   switch (tableName) {
+    case "floors":
+      return result.floorReach;
     case "cards":
       return result.cards;
     case "deaths":
@@ -2376,7 +2984,7 @@ function renderLineChart(container, config) {
   const width = config.minWidth || 760;
   const height = 320;
   const padding = { top: 20, right: 18, bottom: 34, left: 46 };
-  const chart = createSvgChartShell(width, height, config.legend || []);
+  const chart = createSvgChartShell(width, height, config.legend || [], config.axisLabels || {});
   const { svg } = chart;
   const innerWidth = width - padding.left - padding.right;
   const innerHeight = height - padding.top - padding.bottom;
@@ -2441,7 +3049,7 @@ function renderScatterChart(container, config) {
   const width = config.minWidth || 640;
   const height = 320;
   const padding = { top: 20, right: 18, bottom: 34, left: 46 };
-  const chart = createSvgChartShell(width, height, config.legend || []);
+  const chart = createSvgChartShell(width, height, config.legend || [], config.axisLabels || {});
   const { svg } = chart;
   const innerWidth = width - padding.left - padding.right;
   const innerHeight = height - padding.top - padding.bottom;
@@ -2480,7 +3088,7 @@ function renderScatterChart(container, config) {
   container.append(chart.shell);
 }
 
-function createSvgChartShell(width, height, legendItems) {
+function createSvgChartShell(width, height, legendItems, axisLabels = {}) {
   const shell = document.createElement("div");
   shell.className = "chart-shell";
 
@@ -2520,6 +3128,23 @@ function createSvgChartShell(width, height, legendItems) {
 
   scroller.append(svg);
   shell.append(scroller);
+
+  if (axisLabels.x || axisLabels.y) {
+    const footer = document.createElement("div");
+    footer.className = "chart-axis-footer";
+
+    const xLabel = document.createElement("span");
+    xLabel.className = "chart-axis-label";
+    xLabel.textContent = `X axis: ${axisLabels.x || ""}`;
+
+    const yLabel = document.createElement("span");
+    yLabel.className = "chart-axis-label";
+    yLabel.textContent = `Y axis: ${axisLabels.y || ""}`;
+
+    footer.append(xLabel, "|",  yLabel);
+    shell.append(footer);
+  }
+
   return { shell, svg };
 }
 

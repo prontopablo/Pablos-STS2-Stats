@@ -7,7 +7,7 @@
   <meta name="description" content="Upload Your Slay the Spire 2 .run files and analyze card and relic win rates in the browser.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="icon" type="image/png" href="queen_boss.png">
+  <link rel="icon" type="image/png" href="website_images/queen_boss.png">
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Space+Grotesk:wght@400;500;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -16,22 +16,47 @@
     <header class="hero">
       <div class="hero-copy">
         <div class="brand-lockup">
-          
-          <div>
-            <img class="brand-mark" src="queen_boss.png" alt="">
+          <div class="brand-copy">
+            <img class="brand-mark" src="website_images/queen_boss.png" alt="">
             <h1>Pablo's STS 2 Stats</h1>
+
+              <div class="brand-links" aria-label="Project links">
+                <a class="brand-link" href="https://github.com/prontopablo/Pablos-STS2-Stats" target="_blank" rel="noreferrer" aria-label="Open the GitHub repository" data-help-tooltip="GitHub repository for this website">
+                  <img class="brand-link-icon" src="website_images/github.png" alt="">
+                </a>
+                <a id="steamLink" class="brand-link" href="https://store.steampowered.com/app/2868840/Slay_the_Spire_2/" target="_blank" rel="noreferrer" aria-label="Open the Slay the Spire 2 Steam store page" data-help-tooltip="Slay the Spire 2 Steam store page - buy the game if you haven't already!">
+                  <img class="brand-link-icon" src="website_images/steam.png" alt="">
+                </a>
+              </div>
+              
           </div>
         </div>
         <p class="lede">
           Calculate your stats locally in your browser.
           Nothing is uploaded to a server.
         </p>
+        <p class="brand-disclaimer"><i>Not affiliated with MegaCrit Games, this is a fan project.</i></p>
+        <div class="brand-audio-controls">
+          <div id="potionSlosherButton" class="potion-slosher-tab" aria-label="Potion slosher" data-help-tooltip="Purely decorative potion tab. Hover a potion to hear a slosh.">
+            <button class="potion-slosher-button potion-slosher-button--left" type="button" data-potion-slot="0" aria-label="Decorative potion slosher 1">
+              <img class="potion-slosher-image" alt="">
+            </button>
+            <button class="potion-slosher-button potion-slosher-button--middle" type="button" data-potion-slot="1" aria-label="Decorative potion slosher 2">
+              <img class="potion-slosher-image" alt="">
+            </button>
+            <button class="potion-slosher-button potion-slosher-button--right" type="button" data-potion-slot="2" aria-label="Decorative potion slosher 3">
+              <img class="potion-slosher-image" alt="">
+            </button>
+          </div>
+          <button id="soundToggleButton" class="brand-audio-button sound-toggle-button" type="button" aria-pressed="false" data-help-tooltip="Enable or disable site sound effects.">Sound Off</button>
+          <button id="musicToggleButton" class="brand-audio-button music-toggle-button" type="button" aria-pressed="false" data-help-tooltip="Enable or disable the merchant theme.">Music Off</button>
+        </div>
       </div>
       <aside class="hero-note merchant-note" id="merchantAside">
         <p class="eyebrow">Merchant Mode</p>
         <div class="merchant-note-footer">
           <button id="merchantRefreshButton" class="merchant-hand-button" type="button" aria-label="Ask the merchant for another line">
-            <img class="merchant-hand" src="merchant_hand.png" alt="">
+            <img class="merchant-hand" src="website_images/merchant_hand_preview.png" alt="">
           </button>
         </div>
         <span id="merchantNoteHint" class="merchant-note-hint">Click the hand to let it loose.</span>
@@ -42,11 +67,10 @@
       <section class="panel uploader-panel">
         <div class="panel-head">
           <h2>Upload Runs</h2>
-          <p>Select individual .run files or choose your entire <i>history</i> folder (<strong>recommended</strong>) for analysis.</p>
         </div>
         <div id="uploadSuccessBanner" class="upload-success-banner" hidden aria-live="polite"></div>
         <p class="upload-help">
-          Windows users can copy this path to find their runs: 
+          Select individual .run files or choose your entire <i>history</i> folder for analysis. Windows users can copy this path to find their runs: 
           <br>
           <span class="upload-path-row">
             <code id="runsPathValue">C:\Users\%USERNAME%\AppData\Roaming\SlayTheSpire2\steam\76561198123716611\profile1\saves\history</code>
@@ -82,7 +106,7 @@
 
       <section class="panel controls-panel" id="controlsPanel">
         <div class="panel-head">
-          <h2>Filters</h2>
+          <h2 class="heading-with-help">Filters <button class="info-pill" type="button" aria-label="Explain filters" data-help-tooltip="Filter stats by character, player count etc.">?</button></h2>
         </div>
 
         <div class="controls-grid">
@@ -141,11 +165,16 @@
         </article>
       </section>
 
-            <section class="panel table-panel">
+      <div id="failureBox" class="failure-box" hidden>
+        <h3>Individual Run File Parse Failures <button class="info-pill" type="button" aria-label="Explain parse failures" data-help-tooltip="List of individual run files that we failed to understand. Can be ignored if you still have other good files.">?</button></h3> 
+        
+        <ul id="failureList"></ul>
+      </div>
+
+      <section class="panel table-panel">
         <div class="panel-head split-head">
           <div>
-            <h2>Cards</h2>
-            <p>Final-build win rates plus reward offer and pick-rate stats for cards found in uploaded runs.</p>
+                  <h2 class="heading-with-help">Cards <button class="info-pill" type="button" aria-label="Explain card stats" data-help-tooltip="Card stats for runs matching applied filters">?</button></h2>
           </div>
           <div class="table-action-group">
             <button id="toggleCardsTableButton" class="button button-ghost table-action-button" type="button">Collapse</button>
@@ -184,8 +213,7 @@
       <section class="panel table-panel">
         <div class="panel-head split-head">
           <div>
-            <h2>Relics</h2>
-            <p>Final-build win rates plus reward offer and pick-rate stats for relics found in uploaded runs.</p>
+            <h2 class="heading-with-help">Relics <button class="info-pill" type="button" aria-label="Explain relic stats" data-help-tooltip="Relic stats for runs matching applied filters">?</button></h2>
           </div>
           <div class="table-action-group">
             <button id="toggleRelicsTableButton" class="button button-ghost table-action-button" type="button">Collapse</button>
@@ -222,49 +250,34 @@
       </section>
 
       <section class="panel chart-panel">
-        <div class="panel-head">
-          <h2 class="heading-with-help">Floors Reached <button class="info-pill" type="button" aria-label="Explain floors reached" data-help-tooltip="Each bar shows the percentage of filtered runs that reached that floor or higher.">?</button></h2>
-          <p>Survival curve showing the percentage of filtered runs that reached each floor.</p>
+        <div class="panel-head split-head">
+          <div>
+            <h2 class="heading-with-help">Floors Reached <button class="info-pill" type="button" aria-label="Explain floors reached" data-help-tooltip="Survival curve showing the percentage of filtered runs that reached each floor.">?</button></h2>
+          </div>
+          <div class="table-action-group">
+            <button id="toggleFloorReachButton" class="button button-ghost table-action-button" type="button">Collapse</button>
+          </div>
         </div>
         <div id="floorReachChart" class="floor-chart" aria-live="polite"></div>
       </section>
-
-      <div id="failureBox" class="failure-box" hidden>
-        <h3>Parse failures</h3>
-        <ul id="failureList"></ul>
-      </div>
 
       <section class="panel table-panel">
         <div class="panel-head split-head">
           <div>
             <h2>Cause of Death</h2>
-            <p>Encounter and event losses across filtered runs.</p>
           </div>
           <div class="table-action-group">
             <button id="toggleDeathsTableButton" class="button button-ghost table-action-button" type="button">Collapse</button>
           </div>
         </div>
 
-        <div id="deathCauseChart" class="death-bar-chart" aria-live="polite"></div>
+        <div id="deathsPanelBody">
+          <div id="deathCauseChart" class="death-bar-chart" aria-live="polite"></div>
 
-        <div id="deathsTableWrap" class="table-wrap">
-          <table id="deathsTable">
-            <thead>
-              <tr>
-                <th data-key="label">Cause</th>
-                <th data-key="type"></th>
-                <th data-key="losses">Losses</th>
-                <th data-key="sharePct">Loss share</th>
-                <th data-key="averageFloor">Avg floor</th>
-              </tr>
-            </thead>
-            <tbody></tbody>
-          </table>
-        </div>
-
-        <div id="deathsTableFooter" class="table-footer">
-          <span id="deathsTableCount" class="table-count"></span>
-          <button id="deathsShowMoreButton" class="button button-ghost table-action-button" type="button">Show more</button>
+          <div id="deathsTableFooter" class="table-footer">
+            <span id="deathsTableCount" class="table-count"></span>
+            <button id="deathsShowMoreButton" class="button button-ghost table-action-button" type="button">Show more</button>
+          </div>
         </div>
       </section>
 
@@ -302,13 +315,21 @@
           </section>
         </div>
       </section>
+
+      <section class="panel chart-panel">
+        <div class="panel-head">
+          <h2>Route Composition</h2>
+          <p>Share of room types chosen in wins and losses. Boss, treasure, and ancient nodes are excluded.</p>
+        </div>
+        <div id="routeCompositionChart" class="route-pie-chart" aria-live="polite"></div>
+      </section>
     </main>
   </div>
 
   <div id="merchantTopDialog" class="merchant-top-dialog" hidden aria-live="polite">
     <p id="merchantTopDialogText"></p>
   </div>
-  <img id="merchantFloatingHand" class="merchant-floating-hand" src="merchant_hand.png" alt="" hidden>
+  <img id="merchantFloatingHand" class="merchant-floating-hand" src="website_images/merchant_hand.png" alt="" hidden>
   <div id="hoverTooltip" class="hover-tooltip" hidden></div>
   <div id="statusToast" class="status-toast" hidden aria-live="polite"></div>
 
