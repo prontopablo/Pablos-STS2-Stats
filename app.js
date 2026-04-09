@@ -189,6 +189,27 @@ const RELIC_PREFIX = "RELIC.";
 const ENCOUNTER_PREFIX = "ENCOUNTER.";
 const EVENT_PREFIX = "EVENT.";
 const NONE_SENTINEL = "NONE.NONE";
+const STARTER_CARD_IDS = new Set([
+  "DEFEND_DEFECT",
+  "DEFEND_IRONCLAD",
+  "DEFEND_NECROBINDER",
+  "DEFEND_REGENT",
+  "DEFEND_SILENT",
+  "STRIKE_DEFECT",
+  "STRIKE_IRONCLAD",
+  "STRIKE_NECROBINDER",
+  "STRIKE_REGENT",
+  "STRIKE_SILENT",
+  "BODYGUARD",
+  "BASH",
+  "DUALCAST",
+  "FALLING_STAR",
+  "NEUTRALIZE",
+  "ZAP",
+  "VENERATE",
+  "SURVIVOR",
+  "UNLEASH",
+]);
 const displayMetadata = {
   cardTitles: Object.create(null),
   cardDescriptions: Object.create(null),
@@ -272,6 +293,7 @@ const dom = {
   minSamplesInput: document.getElementById("minSamplesInput"),
   searchInput: document.getElementById("searchInput"),
   includeAbandonedInput: document.getElementById("includeAbandonedInput"),
+  includeStarterCardsInput: document.getElementById("includeStarterCardsInput"),
   fileStatus: document.getElementById("fileStatus"),
   privacyStatus: document.getElementById("privacyStatus"),
   summaryGrid: document.getElementById("summaryGrid"),
@@ -449,6 +471,7 @@ function bindControls() {
   dom.minSamplesInput.addEventListener("input", recompute);
   dom.searchInput.addEventListener("input", recompute);
   dom.includeAbandonedInput.addEventListener("change", recompute);
+  dom.includeStarterCardsInput.addEventListener("change", recompute);
   if (dom.copyPathButton) {
     dom.copyPathButton.addEventListener("click", handleCopyPathClick);
   }
@@ -1037,7 +1060,7 @@ function updateSort(tableName, key) {
 async function handleSelectedFiles(fileList) {
   const incomingFiles = Array.from(fileList || []).filter((file) => file.name.endsWith(".run"));
   if (incomingFiles.length === 0) {
-    dom.fileStatus.textContent = "No .run files found in selection";
+    dom.fileStatus.textContent = "No .run files found in selection, did you select the \"history\" folder?";
     hideUploadFeedback();
     showStatusToast("No .run files found in the selected files.");
     return;
@@ -1085,6 +1108,7 @@ function clearData() {
   dom.searchInput.value = "";
   dom.minSamplesInput.value = "3";
   dom.includeAbandonedInput.checked = false;
+  dom.includeStarterCardsInput.checked = false;
   resetCharacterOptions([]);
   resetPartySizeOptions([]);
   hideUploadFeedback();
@@ -1241,6 +1265,7 @@ function recompute() {
   const options = {
     partySize: dom.partySizeSelect.value,
     includeAbandoned: dom.includeAbandonedInput.checked,
+    includeStarterCards: dom.includeStarterCardsInput.checked,
     character: dom.characterSelect.value,
     minSamples,
     search: dom.searchInput.value.trim().toLowerCase(),
@@ -2035,6 +2060,10 @@ function updateItemStats(stats, counts, won, imageHint = "") {
 function finalizeRows(stats, options, itemType) {
   const rows = [];
   for (const row of stats.values()) {
+    if (!shouldIncludeItemRow(row.id, itemType, options)) {
+      continue;
+    }
+
     if (row.samples < options.minSamples) {
       continue;
     }
@@ -2060,6 +2089,10 @@ function finalizeRows(stats, options, itemType) {
 function finalizeOfferRows(stats, options, totalScreens, itemType) {
   const rows = [];
   for (const row of stats.values()) {
+    if (!shouldIncludeItemRow(row.id, itemType, options)) {
+      continue;
+    }
+
     if (row.offered < options.minSamples) {
       continue;
     }
@@ -2088,6 +2121,18 @@ function finalizeOfferRows(stats, options, totalScreens, itemType) {
   }
 
   return rows;
+}
+
+function shouldIncludeItemRow(itemId, itemType, options) {
+  if (itemType === "card" && !options.includeStarterCards && isStarterCardId(itemId)) {
+    return false;
+  }
+
+  return true;
+}
+
+function isStarterCardId(itemId) {
+  return STARTER_CARD_IDS.has(stripKnownPrefix(String(itemId || "")).toUpperCase());
 }
 
 function matchesSearch(itemId, search, itemType) {
@@ -2185,7 +2230,7 @@ function renderSummary(result) {
   }
 
   dom.privacyStatus.textContent = result.processedFiles > 0
-    ? `${result.skippedAbandoned} abandoned runs skipped, ${result.skippedCharacter} excluded by character filter`
+    ? `${result.skippedAbandoned} abandoned runs skipped`
     : "Analysis stays in your browser";
 }
 

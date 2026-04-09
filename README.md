@@ -30,6 +30,7 @@ All parsing happens in your browser. No uploaded runs are sent to a backend serv
 
 1. Open the website in a browser.
 2. Drag <code>.run</code> files onto the dropzone, or <strong>Select folder</strong> to choose your Slay the Spire 2 <code>history</code> folder.
+3. On Windows, start at <code>%APPDATA%\SlayTheSpire2\steam</code>, then open your own <code>&lt;SteamID&gt;\profileX\saves\history</code> folder. The Steam ID and profile number are different for each player.
 4. Use the filters to narrow the dataset.
 5. Review the tables and charts.
 6. Lose to the Queen
@@ -64,3 +65,6 @@ This is a plain static site. There is no build step. Feel free to clone this and
 - The repo is intentionally simple: HTML, CSS, JavaScript, static assets, and data manifests.
 - If you change asset paths or folder names, update the related manifest references in <code>app.js</code>.
 - Feel free to fork it, extend it, or publish your own stats view on GitHub Pages.
+
+
+# TODO: add event choices history win/loss

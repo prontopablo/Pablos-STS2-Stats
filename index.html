@@ -69,27 +69,44 @@
           <h2>Upload Runs</h2>
         </div>
         <div id="uploadSuccessBanner" class="upload-success-banner" hidden aria-live="polite"></div>
-        <p class="upload-help">
-          Select individual .run files or choose your entire <i>history</i> folder for analysis. Windows users can copy this path to find their runs: 
-          <br>
-          <span class="upload-path-row">
-            <code id="runsPathValue">C:\Users\%USERNAME%\AppData\Roaming\SlayTheSpire2\steam\76561198123716611\profile1\saves\history</code>
-            <button
-              id="copyPathButton"
-              class="button button-secondary copy-path-button"
-              type="button"
-              data-copy-text="C:\Users\%USERNAME%\AppData\Roaming\SlayTheSpire2\steam\76561198123716611\profile1\saves\history"
-            >
-              Copy
-            </button>
-          </span>
-        </p>
-
+        <details class="upload-help-pill">
+          <summary class="upload-help-summary">
+            <span class="upload-help-question">Where can I find my runs?</span>
+            <span class="upload-help-summary-mark" aria-hidden="true">?</span>
+          </summary>
+          <div class="upload-help-popover">
+            <div class="upload-help-gallery">
+              <figure class="upload-help-card">
+                <figcaption><h3>Step 1</h3>Click the copy button below for the shortcut path for Windows.</figcaption>
+                <div class="upload-path-row">
+                <span class="upload-path-label">Windows shortcut:</span>
+                <code id="runsPathValue">%APPDATA%\SlayTheSpire2\steam</code>
+                <button
+                  id="copyPathButton"
+                  class="button button-secondary copy-path-button"
+                  type="button"
+                  data-copy-text="%APPDATA%\SlayTheSpire2\steam"
+                >
+                  Copy
+                </button>
+              </div>
+              </figure>
+              <figure class="upload-help-card">
+                <figcaption><h3>Step 2</h3>Click the Select folder button below the upload area.</figcaption>
+                <img src="website_images/tutorial_1.png" alt="The upload panel with the blue Select folder button highlighted." loading="lazy">
+              </figure>
+              <figure class="upload-help-card">
+                <figcaption><h3>Step 3</h3>Paste the copied path, then click through your folders: <br><span class="upload-path-label">Steam ID > profile1 > saves</span><br> then choose the history folder for upload.</figcaption>
+                <img src="website_images/tutorial_2.png" alt="The folder picker with the path bar highlighted and the history folder selected." loading="lazy">
+              </figure>
+            </div>
+          </div>
+        </details>
+        <br>
         <div id="dropzone" class="dropzone" tabindex="0" aria-label="Upload Slay the Spire 2 run files">
-          <p class="dropzone-title">Drop `.run` files here</p>
-          <p class="dropzone-subtitle">or click here to choose a folder</p>
+          <p class="dropzone-title">Click here to choose a folder</p>
+          <p class="dropzone-subtitle">or drag and drop .run files here</p>
         </div>
-
         <div class="upload-actions">
           <label class="button button-primary">
             <input id="folderInput" type="file" webkitdirectory directory multiple hidden>
@@ -137,7 +154,13 @@
         <br>
         <div class="toggle-row">
           <label class="toggle">
-            <span>Include abandoned runs: <input id="includeAbandonedInput" type="checkbox"></span>
+            <input id="includeAbandonedInput" type="checkbox">
+            <span>Include abandoned runs</span>
+          </label>
+          |
+          <label class="toggle">
+            <input id="includeStarterCardsInput" type="checkbox">
+            <span class="field-label">Include starter cards <button class="info-pill" type="button" aria-label="Explain starter cards" data-help-tooltip="Include Strike, Defend, and each character's other starter-deck cards in card stats and charts.">?</button></span>
           </label>
         </div>
       </section>
